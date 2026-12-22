@@ -20,7 +20,16 @@
 
 ---
 
-### Режим "Классика" (Три Фазы)
+### Режимы боя (голосование группы)
+Перед пулом босса группа голосованием выбирает режим:
+- **«Классика»:** повышенный дроп, фазы боя, синематики, урон проходит по процентной матрице (10-20% от макс. HP).
+- **«Аркада»:** упрощённый режим без фаз и без скриптовых сцен «Истории», чистый DPS/Defense-чек.
+
+**Ваучер продажи:** выдаётся игроку-убийце (уровень самого убийцы не важен), если он убивает босса в группе с персонажем, чей уровень **не более чем на 5 уровней ниже уровня босса**. Ваучер снимает жёлтый замок для выставления старой вещи на аукцион.
+
+**Жёсткий ограничитель:** если в инстанс к боссу (в группе или соло) заходит персонаж **более чем на 5 уровней ниже босса**, перед началом боя запускается кат-сцена, где босс превентивно ваншотит его абилкой **без возможности воскрешения** до конца боя и отпускает презрительную насмешку.
+
+### "Классика" (Три Фазы)
 
 #### Механика "История" (Story Mode Animation)
 Особый тип атаки. При попадании игрок переходит в короткую принудительную анимацию: его отбрасывает на 3-4 метра, и он падает на землю. **Важно:** Во время этой анимации игрок не получает урона и не теряет контроль над персонажем после её завершения (это просто кинематографичный отброс для антуража, сбивающий ритм, но не ломающий геймплей).
@@ -84,6 +93,15 @@ Wandered, lost weight, ended up with bandits. The gang was young, needed hands t
 Abandoned fort or bandit forest camp. Surrounded by feast remains: bones, torn clothes, fire pits. No "trophies on walls" — he's not a collector, he's a predator.
 
 ---
+
+### Combat Modes (Party Vote)
+Before the boss pull the party votes on the mode:
+- **"Classic":** increased drop, fight phases, cinematics, damage goes through the percentage matrix (10-20% of max HP).
+- **"Arcade":** simplified mode without phases and without scripted "Story" scenes, a pure DPS/Defense check.
+
+**Sale Voucher:** granted to the killing player (the killer's own level does not matter) if they kill the boss in a party with a character whose level is **no more than 5 levels below the boss level**. The voucher removes the yellow lock for listing an old item on the auction.
+
+**Hard limiter:** if a character enters the boss instance (in a party or solo) **more than 5 levels below the boss**, a cutscene plays before combat starts: the boss preemptively one-shots them with an ability **without any chance of resurrection** for the rest of the fight and delivers a scornful taunt.
 
 ### "Classic" Mode (Three Phases)
 

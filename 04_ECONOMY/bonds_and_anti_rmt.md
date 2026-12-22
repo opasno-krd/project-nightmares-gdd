@@ -21,16 +21,19 @@
     *   *Эффект:* RMT-шник вынужден тратить десятки часов на "прогрев" аккаунта ради копеечной передачи, что убивает рентабельность ботов. Честные игроки получают удобный инструмент для общих нужд гильдии или дуо.
 
 ### 2. Правила Прямого Трейда (Direct Trade)
-*   **Мгновенная привязка (Hard Bind):** Любой предмет, переданный через прямой трейд, мгновенно и навсегда привязывается к аккаунту получателя (Account Bound). 
-    *   *Важно:* Никакие Ваучеры продажи не могут снять эту привязку. Вещь можно передать только твинку на *том же самом аккаунте* через Общий Сундук (Shared Vault).
+*   **Мгновенная привязка (Hard Bind):** Любой предмет, переданный через прямой P2P-трейд, мгновенно и навсегда получает статус **Account Bound** (привязка к аккаунту, не к персонажу).
+    *   *Твинки:* Вещь можно свободно передавать на своих твинков через Общий Сундук аккаунта (Shared Vault).
+    *   *Дальнейшие сделки:* Полностью невозможны. Единственный выход — **разбор на запчасти (скрап)**.
+    *   *Важно:* Никакие Ваучеры продажи не могут снять эту привязку.
 
-### 3. Аукцион и Ваучеры (The Auction Reality)
-Торговля без ваучеров разрешена, но она является контролируемым «налоговым стоком» (Gold Sink).
+### 3. Первые 24 часа (без Ваучера)
+Торговля целыми вещами (исключая материалы, расходники, рецепты, скрап и книги) подчиняется правилу 24 часов:
 
-*   **Стандартная продажа (без Ваучера):** Разрешена в пределах 48-часового окна после дропа.
-    *   *Налог:* Аукционный дом забирает **15%** от итоговой суммы. Это делает массовый трансфер золота через аукцион математически убыточным.
-*   **Продажа с Ваучером Наставника:** Добывается при убийстве босса в группе с игроком, чей уровень **не более чем на 5 уровней ниже** уровня босса.
-    *   *Эффект:* Снижает налог аукциона (например, до 5%) и дает приоритетный показ. Стимулирует хай-левел игроков помогать новичкам.
+*   **Первые 24 часа после дропа:** Вещь не имеет привязок. Доступен прямой P2P-трейд или выставление на аукцион **без Ваучера**.
+*   **Срок лота на аукционе:** **7 суток** (для целых вещей).
+*   **По истечении 24 часов:** Вещь получает статус **«Частичная привязка»** (жёлтый замочек в UI). P2P-трейд закрывается. Продажа на аукционе возможна только при использовании **Ваучера продажи**.
+*   **Ваучер продажи:** Выдаётся игроку-убийце (уровень самого убийцы не важен), если он убивает босса в группе с персонажем, чей уровень **не более чем на 5 уровней ниже уровня босса**. Ваучер снимает жёлтый замок для выставления старой вещи на аукцион.
+*   **Налог:** Аукционный дом забирает **15%** от итоговой суммы. Это делает массовый трансфер золота через аукцион математически убыточным.
 *   **Защита от Лаундринга (Median Check):** Если цена лота превышает медианную рыночную цену за последние 6 часов на 250% и более, система либо блокирует лот, либо применяет к нему **налог 90%**.
 *   **Метка «Коммерческий»:** Предметы, купленные на аукционе, можно перепродавать на аукционе (с повторным налогом), но их **запрещено передавать через прямой трейд**, чтобы разорвать цепочку отмывания золота.
 
@@ -57,15 +60,18 @@ Relationships start at Level 0. The gold transfer limit in direct trade grows sm
     *   *Effect:* An RMT operator is forced to spend dozens of hours "warming up" an account for a meager transfer, destroying bot profitability. Honest players get a convenient tool for guild or duo needs.
 
 ### 2. Direct Trade Rules
-*   **Instant Binding (Hard Bind):** Any item transferred via direct trade is instantly and permanently bound to the receiver's account (Account Bound).
-    *   *Note:* No Sale Vouchers can remove this bind. The item can only be transferred to an alt on the *same account* via the Shared Vault.
+*   **Instant Binding (Hard Bind):** Any item transferred via direct P2P trade instantly and permanently receives the **Account Bound** status (bound to the account, not the character).
+    *   *Alts:* The item can be freely transferred to your alts via the account Shared Vault.
+    *   *Further deals:* Fully impossible. The only way out is **dismantling for parts (scrap)**.
+    *   *Note:* No Sale Vouchers can remove this bind.
 
-### 3. Auction & Vouchers (The Auction Reality)
-Trading without vouchers is allowed but acts as a controlled "Gold Sink".
+### 3. First 24 Hours (without Voucher)
+Trading whole items (excluding materials, consumables, recipes, scrap, and books) follows the 24-hour rule:
 
-*   **Standard Sale (No Voucher):** Allowed within the 48-hour post-drop window.
-    *   *Tax:* The Auction House takes a **15%** cut. This makes mass gold transfer via auction mathematically unprofitable.
-*   **Sale with Mentor Voucher:** Drops from bosses when in a party with a player whose level is **no more than 5 levels below** the boss level.
-    *   *Effect:* Reduces auction tax (e.g., to 5%) and grants priority visibility. Incentivizes high-level players to help newbies.
+*   **First 24 hours after drop:** The item has no binds. Direct P2P trade or auction listing **without a Voucher** is available.
+*   **Auction listing duration:** **7 days** (for whole items).
+*   **After 24 hours:** The item receives the **"Partial Bind"** status (yellow lock in UI). P2P trade closes. Auction sale is possible only with a **Sale Voucher**.
+*   **Sale Voucher:** Granted to the killing player (the killer's own level does not matter) if they kill a boss in a party with a character whose level is **no more than 5 levels below the boss level**. The voucher removes the yellow lock for listing an old item on the auction.
+*   **Tax:** The Auction House takes a **15%** cut. This makes mass gold transfer via auction mathematically unprofitable.
 *   **Anti-Laundering Protection (Median Check):** If a listing price exceeds the 6-hour median market price by 250% or more, the system either blocks the listing or applies a **90% tax**.
 *   **"Commercial" Tag:** Items bought on the auction house can be resold on the auction house (with the tax applied again), but they **cannot be transferred via direct trade**, breaking the gold laundering chain.

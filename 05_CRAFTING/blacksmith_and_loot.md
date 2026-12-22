@@ -40,10 +40,11 @@
 Кузнецы в разных частях мира используют разные технологии. Ты не сможешь скрафтить "Изогнутый демонический клинок" у кузнеца в человеческом соборе. Там куют только прямые паладинские мечи. Демонический стиль требует кузнеца в землях хаоса.
 
 ### 7. Процесс Крафта и Импринтинга (One-Stop Shop)
-1. Выбор рецепта из "Моих Рецептов".
-2. Выбор материалов (с учетом правила "Гибкости материалов").
-3. Создание **Болванки** или готовой вещи.
-4. **Мгновенный Импринтинг:** Вложение "Свитка Отпечатка" навыка прямо в окне кузнеца.
+1.  Выбор рецепта из "Моих Рецептов".
+2.  Выбор материалов (с учетом правила "Гибкости материалов").
+3.  Создание **Заготовки** (Болванки) или готовой вещи. Термин «Болванка»/«Заготовка» относится только к предмету, скрафченному кузнецом; из мобов падают не целые вещи, а искорёженные части (скрап) для сборки чертежа.
+4.  **Перенос навыков оружия:** При разборе качественной магической вещи её свойство/навык можно перенести на другой предмет с потерей качества и штрафом за несовпадение типа оружия (например, «Ядовитое жало» с лука: на колющее −10%, на рубящее −15%, на дробящее −25%). Перенос без потери качества доступен только на высоких рангах редкой выбиваемой **книги кузнеца**.
+5.  **Мгновенный Импринтинг:** Вложение "Свитка Отпечатка" навыка прямо в окне кузнеца.
 
 ---
 
@@ -80,14 +81,15 @@ A blacksmith's recipe describes the **construction** of an item, not rigidly fix
 
 ### 6. The Blacksmith: Interface & Regional Styles
 The blacksmith window is divided into two tabs:
-1. **Blacksmith's Catalog:** Base items available in this region.
-2. **My Recipes:** Blueprints unlocked by the player.
+1.  **Blacksmith's Catalog:** Base items available in this region.
+2.  **My Recipes:** Blueprints unlocked by the player.
 
 **Regional & Factional Lock:**
 Blacksmiths in different parts of the world use different technologies. You cannot craft a "Curved Demonic Blade" at a blacksmith in a human cathedral. They only forge straight paladin swords. Demonic style requires a blacksmith in the lands of chaos.
 
 ### 7. Crafting & Imprinting Process (One-Stop Shop)
-1. Select recipe from "My Recipes".
-2. Select materials (utilizing the "Material Flexibility" rule).
-3. Craft a **Blank** or base-quality item.
-4. **Instant Imprinting:** Embed an "Imprint Scroll" directly in the blacksmith window.
+1.  Select recipe from "My Recipes".
+2.  Select materials (utilizing the "Material Flexibility" rule).
+3.  Craft a **Blank** (Заготовка) or a base-quality item. The term "Blank"/"Заготовка" refers only to an item crafted by the blacksmith; mobs drop mangled parts (scrap) for blueprint assembly, not whole items.
+4.  **Weapon skill transfer:** When dismantling a quality magic item, its property/skill can be transferred to another item with a loss of quality and a penalty for weapon-type mismatch (e.g., "Poisonous Sting" from a bow: -10% to piercing, -15% to slashing, -25% to blunt). Transfer without quality loss is available only at high ranks of the rare dropped **blacksmith's book**.
+5.  **Instant Imprinting:** Embed an "Imprint Scroll" directly in the blacksmith window.

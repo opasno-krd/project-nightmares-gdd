@@ -14,12 +14,12 @@
 Знать — это алчные, развращенные интриганы, которые не участвуют в войнах и заварухах. Их удел — балы, интриги и **тотальный контроль над распространением знаний**.
 
 **Механика торговли книгами:**
-*   **Запрет на аукционе:** Торговля книгами навыков на открытом аукционе **строго запрещена** под страхом смерти. Это закон, который охраняется наемниками знати.
-*   **Черный рынок:** Единственный способ купить книгу — у **торговца-контрабандиста**. 
+*   **Книги до 30-го уровня:** Легальны и продаются в профильных гильдиях города.
+*   **Запрет на аукционе:** Торговля книгами навыков 30+ уровня на открытом аукционе **строго запрещена** под страхом смерти. Это закон, который охраняется наемниками знати.
+*   **Попытка сбыта в городе:** Попытка продать книгу 30+ городскому вендору или открыть окно P2P-трейда в городе с ней в инвентаре вызывает стражу. Книга конфискуется в пользу знати с выплатой компенсации около **1000 золота** (менее 5% рыночной цены).
+*   **Чёрный рынок:** Сбыт и покупка запрещённых книг 30+ идут только через **странствующих торговцев** (старик с повозкой на дорогах между посёлками, не заходящий в города) — то есть в открытой **PvP-зоне**.
     *   *Ассортимент:* Ровно **5 случайных книг** в день, обновляются ежедневно.
-    *   *Уровень:* Только книги до **30-го уровня**. 
     *   *Цена:* Оверпрайс в 3-5 раз от реальной стоимости.
-*   **Книги 45+ уровня:** Их нет даже у контрабандистов. Такие книги можно только **тихо выбить** в опасных подземельях, вставить в слот и **никогда не говорить об этом вслух**. Знать конфискует и казнит владельцев таких знаний.
 
 **Эффект:** Это создает атмосферу страха, нелегальной торговли и ценности каждой найденной книги. Игрок не просто "фармит лут", он **нарушает закон**, собирая знания.
 
@@ -30,19 +30,19 @@
 *   **Мистики (Тайные культы):** Бог не уснул, он **отравлен**. Его разум распадается, и кошмары — это симптомы его агонии.
 *   **Фаталисты (Нигилисты):** Мира не существует. Мы все — фрагменты сна, и когда Бог проснется (или умрет), всё исчезнет.
 
-**Вражды между религиями нет.** Это просто разные точки зрения, которые сосуществуют в разных уголках мира и среди разных слоев общества.
+**Вражды между религиями нет.** Три официальные трактовки Единого Бога не враждуют между собой, но все три ревностно относятся к **еретикам и Староверам** (местное духовенство нередко записывает в еретики с излишней прытью). Это просто разные точки зрения, которые сосуществуют в разных уголках мира и среди разных слоев общества.
 
 ### 4. Семь Помощников: Имена и Сферы / The Seven Attendants: Names and Spheres
 
-** Русский**
-Когда Бог уснул, его 7 Помощников, которые должны были поддерживать мир в равновесии, не выдержали бремени свободы. Их сферы деятельности исказились, и они решили устранить «босса», чтобы самим править этим миром. У каждого есть имя и своя доминирующая сфера, которая пошла по темному пути.
+**Русский**
+Когда Бог уснул, его 7 Помощников, которые должны были поддерживать мир в равновесии, не выдержали бремени свободы. Их сферы деятельности исказились, и они решили устранить «босса», чтобы самим править этим миром. У каждого есть имя и своя доминирующая сфера, которая пошла по тёмному пути.
 
 1. **Архикус (Archikus) — Сфера: Порядок, Структура, Металлы, Земля.**
    * *Изначальная роль:* Архитектор мира, настройщик процессов, логист, кузнец основ.
-   * *Искажение:* Его порядок превратился в мертвую бюрократию и застой. Он хочет превратить мир в идеальный, но бездушный механизм. Его последователи — инквизиторы, надсмотрщики и безликие стражи в тяжелых латах.
+   * *Искажение:* Его порядок превратился в мёртвую бюрократию и застой. Он хочет превратить мир в идеальный, но бездушный механизм. Его последователи — инквизиторы, надсмотрщики и безликие стражи в тяжёлых латах.
 2. **Низарот (Nizarot) — Сфера: Чувства, Желания, Эмпатия.**
    * *Изначальная роль:* Хранитель эмоционального спектра людей, дарующий радость и сострадание.
-   * *Искажение:* Ему быстро надоела «светлая сторона», и он выбрал путь искушений, пороков и темных страстей (ту самую «темную сторону с печеньками»). Он управляет зависимостями, манией и развратом. Его агенты — шпионы, отравители, сводники и придворные интриганы.
+   * *Искажение:* Ему быстро надоела «светлая сторона», и он выбрал путь искушений, пороков и тёмных страстей (ту самую «тёмную сторону с печеньками»). Он управляет зависимостями, манией и развратом. Его агенты — шпионы, отравители, сводники и придворные интриганы.
 3. **Вейлит (Vaelith) — Сфера: Жизнь, Природа, Флора и Фауна.**
    * *Изначальная роль:* Садовник мира, отвечающий за рост, урожай и баланс экосистем.
    * *Искажение:* Жизнь без контроля стала раковой опухолью. Вейлит полюбил гниль, паразитов и мутировавшую флору. Его леса — это кровавые джунгли, где растения охотятся на животных.
@@ -51,15 +51,15 @@
    * *Искажение:* Знания без морали ведут к безумию. Морват погрузился в запретные лои, ментальные болезни и одержимость. Именно он стоит за безумными магами и проклятыми артефактами.
 5. **Веспера (Vespera) — Сфера: Время, Циклы, Судьба.**
    * *Изначальная роль:* Хранительница временных потоков, сезонов и естественного увядания.
-   * *Искажение:* Она полюбила стагнацию. Веспера создает временные петли, ускоряет старение врагов и превращает целые регионы в застывшие, выцветшие пустоши, где время остановилось.
+   * *Искажение:* Она полюбила стагнацию. Веспера создаёт временные петли, ускоряет старение врагов и превращает целые регионы в застывшие, выцветшие пустоши, где время остановилось.
 6. **Бэлгор (Baelgor) — Сфера: Сила, Выживание, Защита.**
    * *Изначальная роль:* Страж мира, обеспечивающий физическую выживаемость видов.
    * *Искажение:* Выживание превратилось в тиранию и право сильного. Бэлгор проповедует бессмысленную резню, превращает своих последователей в бездумных берсерков и верит, что мир должен быть выкован только в крови.
 7. **Эрет (Ereth) — Сфера: Душа, Сны, Переход.**
    * *Изначальная роль:* Проводник душ, хранитель снов Спящего Бога.
-   * *Искажение:* Эрет оказался ближе всех к разуму Бога и сошел с ума от его кошмаров. Теперь он сам генерирует эти кошмары, создавая призраков, ловушки для душ и аномалии, чтобы Бог никогда не проснулся, а Эрет правил его сном вечно.
+   * *Искажение:* Эрет оказался ближе всех к разуму Бога и сошёл с ума от его кошмаров. Теперь он сам генерирует эти кошмары, создавая призраков, ловушки для душ и аномалии, чтобы Бог никогда не проснулся, а Эрет правил его сном вечно.
 
-*Роль в геймплее:* Эти 7 сущностей — фундамент для будущих боссов, фракций и типов подземелий. Даже если игрок не встречает их лично, он постоянно сталкивается с их искаженным влиянием: гнилые леса Вейлит, безумные маги Морвата и тяжелые латы стражей Архикуса.
+*Роль в геймплее:* Эти 7 сущностей — фундамент для будущих боссов, фракций и типов подземелий. Даже если игрок не встречает их лично, он постоянно сталкивается с их искажённым влиянием: гнилые леса Вейлит, безумные маги Морвата и тяжёлые латы стражей Архикуса.
 
 ---
 
@@ -77,12 +77,12 @@ Humans have lived in this world for millennia, but technology has not advanced b
 The nobility are greedy, corrupt intriguers who do not participate in wars and conflicts. Their domain is balls, intrigues, and **total control over the distribution of knowledge**.
 
 **Book Trading Mechanics:**
-*   **Auction Ban:** Trading skill books on the open auction is **strictly forbidden** under penalty of death. This law is enforced by the nobility's mercenaries.
-*   **Black Market:** The only way to buy a book is from a **smuggler trader**.
+*   **Books up to level 30:** Legal and sold in the city's specialized guilds.
+*   **Auction Ban:** Trading level 30+ skill books on the open auction is **strictly forbidden** under penalty of death. This law is enforced by the nobility's mercenaries.
+*   **Attempted city sale:** Attempting to sell a 30+ book to a city vendor or opening a P2P trade window in a city with it in your inventory summons the guards. The book is confiscated in favor of the nobility with a compensation of about **1000 gold** (less than 5% of the market price).
+*   **Black Market:** Sales and purchases of forbidden 30+ books happen only via **wandering traders** (an old man with a cart on the roads between villages, never entering cities) — i.e., in an open **PvP zone**.
     *   *Assortment:* Exactly **5 random books** per day, refreshed daily.
-    *   *Level:* Only books up to **level 30**.
     *   *Price:* 3-5x markup over real value.
-*   **Level 45+ Books:** Not even smugglers have them. Such books can only be **quietly looted** in dangerous dungeons, slotted, and **never spoken of aloud**. The nobility confiscates and executes owners of such knowledge.
 
 **Effect:** This creates an atmosphere of fear, illegal trade, and the value of every found book. The player isn't just "farming loot"; they are **breaking the law** by gathering knowledge.
 
@@ -93,7 +93,7 @@ No one knows what God looks like or where he is. Several religions exist, each i
 *   **Mystics (Secret Cults):** God did not fall asleep; he was **poisoned**. His mind is unraveling, and the nightmares are symptoms of his agony.
 *   **Fatalists (Nihilists):** The world does not exist. We are all fragments of a dream, and when God wakes (or dies), everything will vanish.
 
-**There is no war between religions.** These are simply different viewpoints that coexist in different corners of the world and among different social classes.
+**There is no war between religions.** The three official interpretations of the One God do not feud with each other, but all three are zealous against **heretics and Old Believers** (the local clergy often labels people as heretics with excessive zeal). These are simply different viewpoints that coexist in different corners of the world and among different social classes.
 
 ### 4. The Seven Attendants
 When God fell asleep, his 7 Attendants, who were meant to maintain the balance of the world, could not bear the burden of freedom. Their spheres of activity became distorted, and they decided to eliminate the "boss" to rule the world themselves. Each has a name and a dominant sphere that has taken a dark path.
@@ -121,9 +121,3 @@ When God fell asleep, his 7 Attendants, who were meant to maintain the balance o
    * *Distortion:* Ereth was closest to the God's mind and went mad from his nightmares. Now he generates these nightmares himself, creating ghosts, soul traps, and anomalies so that God never wakes up, and Ereth rules his dream forever.
 
 *Role in Gameplay:* These 7 entities are the foundation for future bosses, factions, and dungeon types. Even if the player doesn't meet them personally, they constantly encounter their distorted influence: Vaelith's rotten forests, Morvath's mad mages, and Archikus's heavy-plated guards.
-### 5. Old Believers-Pagans (The Old Believers)
-In remote corners of the world, communities of **Old Believers** survive who reject the concept of the One God. They worship the **7 Attendants** as true gods, believing that they created the world, and the "Sleeper" is a myth invented by the nobility for control.
-
-*   **Rituals:** They conduct ceremonies honoring each of the 7 aspects (e.g., a Rage ritual before battle, a Generosity ritual before trade).
-*   **Attitude to the Player:** If the player carries books related to a specific aspect (e.g., "Berserker Rage" book), Old Believers may accept them as one of their own and offer a unique quest or trader discount.
-*   **Conflict:** The Orthodox Church considers Old Believers heretics and hunts them. This creates tension in certain regions.

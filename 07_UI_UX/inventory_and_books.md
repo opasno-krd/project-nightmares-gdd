@@ -30,14 +30,14 @@
 *   **Разблокировка:** Как только игрок вливает нужное количество SP, страница с анимацией переворачивается. Открывается иконка активного навыка, которую можно **перетащить на панель быстрого доступа**.
 *   **Будущее:** Что находится на следующих страницах — игрок не видит. Это стимулирует исследование, обмен опытом и создание гайдов сообществом (YouTube, форумы).
 
-**Прогрессия слотов (Всего 7 слотов):**
-1. **Старт (3 слота):** *Левая рука, Правая рука, Грудь*
-2. **Уровень 30 (Открываются 4-й и 5-й слоты):** *Ноги*
-3. **Уровень 45 (Открывается 6-й слот):** *Живот/Кор*
-4. **Максимальный уровень (Открывается 7-й слот):** *Голова*
+**Прогрессия слотов (6 книг по телу + 1 слот Реликвии):**
+1. **1 ур. (старт, 3 книги):** *Левая рука, Правая рука, Грудь*.
+2. **30 ур. (+2 книги = 5):** *Живот (Кор), Ноги*.
+3. **55 ур. (+1 книга = 6):** *Голова* (финальная книга для доводки билда).
+4. **60 ур. (7-й слот):** открывается слот **«Реликвия»** рядом с силуэтом персонажа (вместо слота «Голова»). Это гибридный универсальный слот (дает атаку, защиту, навыки или меняет механики). На 60 ур. слот разблокируется в UI как цель («морковка»), а на **65 ур.** в него можно вставить сам предмет-реликвию.
 
-### 3. Таймеры и Визуализация (7 дней и Кровотечение)
-- **Таймер 7 дней:** В углу иконки предмета в инвентаре появляется тонкая цветная полоска. Зеленая (свежий дроп) -> Желтая (прошло 4 дня) -> Красная (осталось <24 часов).
+### 3. Таймеры и Визуализация (24 часа и Кровотечение)
+- **Таймер 24 часов:** В углу иконки предмета в инвентаре появляется тонкая цветная полоска. Зеленая (свежий дроп) -> Желтая (прошло 12 часов) -> Красная (осталось <1 часа). По истечении 24 часов вещь получает статус «Частичная привязка» (жёлтый замочек): P2P-трейд закрывается, продажа на аукционе возможна только с Ваучером продажи.
 - **Замороженное кровотечение:** Когда игрок накладывает повязку (F), рядом со столбом HP появляется иконка бинта с обратным отсчетом (15 сек). Если игрок делает кувырок, иконка «рвется» с характерным звуком, и таймер исчезает.
 
 ---
@@ -72,12 +72,12 @@ When the player clicks on an equipped book, it opens in the interface exactly on
 *   **Unlock:** Once the player invests the required SP, the page turns with an animation. The active skill icon is revealed and can be **dragged to the hotbar**.
 *   **The Future:** What lies on the next pages is unseen. This encourages exploration, knowledge sharing, and community-driven content (YouTube guides, wikis).
 
-**Slot Progression (Total 7 Slots):**
-1. **Start (3 slots):** *Left Hand, Right Hand, Chest*
-2. **Level 30 (Unlocks 4th and 5th slots):** *Legs*
-3. **Level 45 (Unlocks 6th slot):** *Stomach/Core*
-4. **Max Level (Unlocks 7th slot):** *Head*
+**Slot Progression (6 body books + 1 Relic slot):**
+1. **Lvl 1 (start, 3 books):** *Left Hand, Right Hand, Chest*.
+2. **Lvl 30 (+2 books = 5):** *Stomach (Core), Legs*.
+3. **Lvl 55 (+1 book = 6):** *Head* (final book for build tuning).
+4. **Lvl 60 (7th slot):** the **"Relic"** slot unlocks next to the character silhouette (instead of the "Head" slot). This is a hybrid universal slot (grants attack, defense, skills, or changes mechanics). At lvl 60 the slot unlocks in the UI as a goal ("carrot"), and at **lvl 65** the relic item itself can be inserted.
 
-### 3. Timers & Visualization (7 Days & Bleeding)
-- **7-Day Timer:** A thin colored bar appears in the corner of the item icon. Green (fresh drop) -> Yellow (4 days passed) -> Red (<24 hours left).
+### 3. Timers & Visualization (24 Hours & Bleeding)
+- **24-Hour Timer:** A thin colored bar appears in the corner of the item icon. Green (fresh drop) -> Yellow (12 hours passed) -> Red (<1 hour left). After 24 hours the item receives the "Partial Bind" status (yellow lock): P2P trade closes, auction sale is possible only with a Sale Voucher.
 - **Suppressed Bleeding:** When the player bandages (F), a bandage icon with a countdown (15 sec) appears next to the HP bar. If the player dodge rolls, the icon "rips" with a distinct sound, and the timer disappears.

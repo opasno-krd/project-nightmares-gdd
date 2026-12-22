@@ -11,6 +11,11 @@
 *   **Изгой (-1 до -19):** Подозрительная личность. Стража в столицах не пускает в город (придется пользоваться трущобами или обходными путями). Цены у вендоров выше на 10-15%. Клановые кузнецы и торговцы разговаривают неохотно, предлагая худшие условия.
 *   **Искаженный (-20):** Последняя ступень перед пропастью.
 
+### 1.1. Приоритет проверки стражи на входе в город («встречают по одёжке»)
+Единая последовательность проверки на входе в город:
+1.  **Режим Трущоб (закрытый хаб/данж для нищих):** Пока персонаж в рваных тряпьях из Трущоб и без денег, стража в радиусе входа разворачивает его обратно в закрытую зону Трущоб, пока он не заработает на нормальную одежду (цикл Варгуса за 3 золота).
+2.  **Внешний мир:** Как только персонаж одет и вышел в основной мир, на городских воротах работает **проверка репутации** (Изгоев `-1..-19` стража не пускает в столицы).
+
 ### 2. Механика "Эскалации Агрессии" (Правило 5 минут)
 Система различает "разовую месть" и "серийное гриферство", наказывая последнее с математической жестокостью.
 *   **Первое убийство:** Игрок получает **-1 к репутации**. Открывается 5-минутное окно "Эскалации".
@@ -31,7 +36,7 @@
 *   **Низкая репутация:** Персонаж начинает сутулиться, кожа бледнеет или покрывается грязью, под глазами появляются тени. Он выглядит как усохший, мерзкий тип, которому не доверяют. На уровне -20 черты лица начинают искажаться, предвещая превращение в Демона.
 
 ### 5. Источники Репутации
-*   **Положительные:** Убийство ключевых боссов, выполнение гильдейских заданий, получение "Ваучера Наставника" (за помощь новичку), положительные оценки от сопартийцев.
+*   **Положительные:** Убийство ключевых боссов, выполнение гильдейских заданий, получение "Ваучера Продажи" (за убийство босса в группе с персонажем не более чем на 5 уровней ниже босса), положительные оценки от сопартийцев.
 *   **Отрицательные:** Убийство игроков (накапливается скрыто), серийные жалобы от сопартийцев (накопительный эффект), кража из кланового сундука (если механика будет внедрена).
 
 *   **Правило Первого Удара (First Strike Rule) и Благородная Защита:**
@@ -53,6 +58,11 @@ In this world, reputation doesn't reset with a click. It is a gradual loss or ga
 *   **Outcast (-1 to -19):** Suspicious figure. City guards will not let you into capitals (must use slums or backroads). Vendor prices are 10-15% higher. Clan blacksmiths and traders are reluctant to deal with you, offering worse terms.
 *   **Distorted (-20):** The final step before the abyss.
 
+### 1.1. Guard Check Priority at the City Entrance ("Clothes Before Reputation")
+A unified check sequence at the city entrance:
+1.  **Slums Mode (closed hub/dungeon for the poor):** While the character wears the Slums' rags and has no money, the guards within the entrance radius turn them back into the closed Slums zone, until they earn enough for proper clothing (the Vargus cycle for 3 gold).
+2.  **Outer World:** Once the character is dressed and has entered the main world, the **reputation check** works at the city gates (Outcasts `-1..-19` are not let into the capitals).
+
 ### 2. "Escalation of Aggression" Mechanic (The 5-Minute Rule)
 The system distinguishes between "one-time revenge" and "serial griefing", punishing the latter with mathematical cruelty.
 *   **First Kill:** Player receives **-1 Reputation**. A 5-minute "Escalation" window opens.
@@ -73,7 +83,7 @@ No glowing halos or red names over heads. Reputation changes the character model
 *   **Low Reputation:** The character begins to slouch, skin pales or gets dirty, dark circles appear under the eyes. They look like a withered, creepy person who is not to be trusted. At -20, facial features begin to distort, foreshadowing the transformation into a Demon.
 
 ### 5. Reputation Sources
-*   **Positive:** Killing key bosses, completing guild quests, receiving a "Mentor Voucher" (for helping a newbie), positive ratings from party members.
+*   **Positive:** Killing key bosses, completing guild quests, receiving a "Sale Voucher" (for killing a boss in a party with a character no more than 5 levels below the boss), positive ratings from party members.
 *   **Negative:** Killing players (accumulates secretly), serial reports from party members (cumulative effect), stealing from the clan vault (if implemented).
 
 *   **The First Strike Rule & Noble Defense:**
@@ -81,4 +91,3 @@ No glowing halos or red names over heads. Reputation changes the character model
     *   **Aggressor's Penalty:** If you attack first (even from an ambush), you receive the PK penalty (-1 and triggering the 5-minute escalation window), regardless of how the fight unfolds.
     *   **Defender's Reward:** If the victim (who did not attack first) fights back and kills the aggressor, they receive **NO penalty**. Furthermore, they gain **+1 Reputation** for "Noble Defense". The system rewards those who restore order and punish evil, not those who sow it.
     *   **Anti-Bait Protection:** This completely eliminates the tactic where a griefer slightly damages a high-level player to get killed, allowing the griefer's friends to then kill that player "in retaliation". The initiator of combat and the bearer of the aggression flag remains the one who dealt the first damage.
-	

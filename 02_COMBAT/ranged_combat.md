@@ -29,7 +29,7 @@
 Чтобы лучник не чувствовал себя беспомощным, если он забыл купить стрелы или застрял в глубоком данже, книга дает аварийный навык.
 *   **Механика:** Создает эфирные стрелы, которые заполняют колчан.
 *   **Лимит:** Максимум **500 штук**. Они не заменяют физические стрелы (у них средний урон и пробитие).
-*   **Откат (Cooldown):** Восстановление до максимума занимает **3 минуты**.
+*   **Откат (Cooldown):** Восстановление до максимума занимает **20 минут** (лимит 500 стрел; аварийный резерв, чтобы не обесценивать работу кузнецов).
 *   **Тактика:** Это страховка ("казино" на выживание), а не основа билда. Игрок всегда будет стремиться использовать крафтовые физические стрелы для максимального DPS.
 
 ---
@@ -63,5 +63,5 @@ An archer doesn't start with crafting capabilities. It's a skill that must be ea
 To ensure the archer isn't helpless if they forget to buy arrows or get stuck in a deep dungeon, the book provides an emergency skill.
 *   **Mechanic:** Creates ethereal arrows that fill the quiver.
 *   **Limit:** Maximum **500 units**. They do not replace physical arrows (they have average damage and penetration).
-*   **Cooldown:** Regenerating to the maximum cap takes **3 minutes**.
+*   **Cooldown:** Regenerating to the maximum cap takes **20 minutes** (cap of 500 arrows; an emergency reserve so as not to devalue the blacksmiths' work).
 *   **Tactics:** This is a safety net ("survival casino"), not the core of the build. The player will always strive to use crafted physical arrows for maximum DPS.

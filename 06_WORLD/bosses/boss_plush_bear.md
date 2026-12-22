@@ -21,7 +21,16 @@
 
 ---
 
-### Режим "Классика" (Три Фазы)
+### Режимы боя (голосование группы)
+Перед пулом босса группа голосованием выбирает режим:
+- **«Классика»:** повышенный дроп, фазы боя, синематики, урон проходит по процентной матрице (10-20% от макс. HP).
+- **«Аркада»:** упрощённый режим без фаз и без скриптовых сцен «Истории», чистый DPS/Defense-чек.
+
+**Ваучер продажи:** выдаётся игроку-убийце (уровень самого убийцы не важен), если он убивает босса в группе с персонажем, чей уровень **не более чем на 5 уровней ниже уровня босса**. Ваучер снимает жёлтый замок для выставления старой вещи на аукцион.
+
+**Жёсткий ограничитель:** если в инстанс к боссу (в группе или соло) заходит персонаж **более чем на 5 уровней ниже босса**, перед началом боя запускается кат-сцена, где босс превентивно ваншотит его абилкой **без возможности воскрешения** до конца боя и отпускает презрительную насмешку.
+
+### "Классика" (Три Фазы)
 
 #### Фаза 1: "Ах ты падонак!" (100% → 70% HP)
 
@@ -127,6 +136,15 @@ Old children's graveyard. Small graves with toys, plush bears, dolls. Fog hangs 
 **Arena Feature:** Tombstones can be used as cover from party poppers in phase 3.
 
 ---
+
+### Combat Modes (Party Vote)
+Before the boss pull the party votes on the mode:
+- **"Classic":** increased drop, fight phases, cinematics, damage goes through the percentage matrix (10-20% of max HP).
+- **"Arcade":** simplified mode without phases and without scripted "Story" scenes, a pure DPS/Defense check.
+
+**Sale Voucher:** granted to the killing player (the killer's own level does not matter) if they kill the boss in a party with a character whose level is **no more than 5 levels below the boss level**. The voucher removes the yellow lock for listing an old item on the auction.
+
+**Hard limiter:** if a character enters the boss instance (in a party or solo) **more than 5 levels below the boss**, a cutscene plays before combat starts: the boss preemptively one-shots them with an ability **without any chance of resurrection** for the rest of the fight and delivers a scornful taunt.
 
 ### "Classic" Mode (Three Phases)
 
