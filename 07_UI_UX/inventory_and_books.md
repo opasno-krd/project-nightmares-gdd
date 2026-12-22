@@ -17,8 +17,8 @@
   - Одноручное оружие: 1x3 (3 ячейки)
   - Броня (нагрудник), Двуручное оружие: 2x3 (6 ячеек)
 
-**Слоты экипировки (Классика):**
-Шлем, Амулет, Нагрудник, Левая рука, Правая рука, 2 Кольца, Пояс, Сапоги. Никакого разделения на «верх» и «низ» — только цельный нагрудник.
+**Слоты экипировки (Классика, всего 11):**
+Шлем, Амулет, Нагрудник, Левая рука, Правая рука, 2 Кольца, Пояс, **Перчатки (2×2)**, **Штаны/Поножи (2×3)**, Сапоги. Никакого разделения на «верх» и «низ» — только цельный нагрудник; добавленные Перчатки и Штаны/Поножи доводят общее число слотов экипировки до 11 и совпадают с остальными файлами.
 
 ### 2. Меню Книг Навыков (Анатомический интерфейс и Туман Войны)
 Это выезжающий модуль слева от инвентаря. Игрок видит **силуэт своего персонажа**. Книги навыков «вкладываются» в части тела, создавая визуальную связь. Ограничением для размещения книги является **только уровень слота и уровень самой книги**.
@@ -59,8 +59,8 @@ When opened (`I` key), the inventory takes up the right 1/3 of the screen. To it
   - One-handed weapons: 1x3 (3 cells)
   - Armor (Chest), Two-handed weapons: 2x3 (6 cells)
 
-**Equipment Slots (Classic):**
-Helmet, Amulet, Chest, Left Hand, Right Hand, 2 Rings, Belt, Boots. No "top/bottom" armor split — just a unified chest piece.
+**Equipment Slots (Classic, 11 total):**
+Helmet, Amulet, Chest, Left Hand, Right Hand, 2 Rings, Belt, **Gloves (2×2)**, **Legs/Pants (2×3)**, Boots. No "top/bottom" armor split — just a unified chest piece; the added Gloves and Legs/Pants bring the total equipment slots to 11 and match the other files.
 
 ### 2. Skill Books Menu (Anatomical Interface & Fog of War)
 This is a sliding module to the left of the inventory. The player sees a **silhouette of their character**. Skill books are "slotted" into body parts, creating a visual connection. The only restriction for placing a book is the **slot level and the book's level**.

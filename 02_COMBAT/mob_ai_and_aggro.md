@@ -15,6 +15,7 @@
 *   **Люди/Гуманоиды:** Издают громкий крик. Все союзники в радиусе 30 метров получают алерт и бегут на помощь.
 *   **Звери:** Физически бегут за ближайшими сородичами, приводя их к игроку.
 *   **Духи/Нежить:** Мистический призыв. Все нематериальные существа в радиусе 50 метров мгновенно телепортируются или материализуются рядом. 
+*   **Дистанционная агрессия (лучник/маг):** Любое попадание с дистанции **до 25 метров** сбрасывает таймер вызова подмоги и удерживает агро моба на стрелке (моб не зовёт подмогу и не переключается, пока его бьют издалека).
 *   **Важно:** Эта механика **не работает на боссов**. Боссы не зовут подмогу таким образом (их механики прописаны индивидуально).
 
 ### 3. Динамическая Система Приоритетов (Threat Priority)
@@ -60,6 +61,7 @@ If conditions are violated, the mob calls for help. The method depends on the cr
 *   **Beasts:** Physically run to fetch nearby kin, leading them to the player.
 *   **Spirits/Undead:** Mystical summoning. All non-material beings within 50 meters instantly teleport or materialize nearby.
 *   **Important:** This mechanic **does not work on Bosses**. Bosses do not call reinforcements this way (their mechanics are scripted individually).
+*   **Ranged aggression (archer/mage):** Any hit from a distance of **up to 25 meters** resets the reinforcement timer and holds the mob's aggro on the shooter (the mob does not call reinforcements and does not switch while being hit from afar).
 
 ### 3. Dynamic Threat Priority System
 Mobs choose targets based on a dynamic priority number. The higher it is, the more aggressively the mob attacks that target.
@@ -78,8 +80,8 @@ The healer is not an "HP factory" like in old MMOs. Healing is strictly limited 
     *   *Risk:* Grants +70 priority, making the healer the primary target.
 *   **Meditative Heal (Out of Combat):**
     *   Slow cast (7 seconds). Restores **5% HP every 2 seconds** (total 20 ticks = 100% HP).
-    *   *Vulnerability:* If the cast is interrupted (damage taken, combat starts), the healer instantly gains **1000% aggro** from all nearby mobs, and the cast is canceled.
-    *   *Tactical Hack ("Pre-cast"):* Experienced players start casting this 7-second heal *a second before engaging*. If the cast completes successfully, the healer enters combat with a constant healing tick that is hard to interrupt without focusing them down immediately.
+    *   *Vulnerability:* **The meditative HoT breaks on any incoming damage.** If the cast is interrupted (damage taken, combat starts), the healer instantly gains **1000% aggro** from all nearby mobs, and the cast is cancelled. Cast it before the pull / in cover.
+    *   *Tactical Hack ("Pre-cast"):* Experienced players start casting this 7-second heal *a second before engaging*. If the cast completes successfully, the healer enters combat with a constant healing tick that is hard to interrupt without focusing them down first. The emergency heal, by contrast, fires instantly under focus.
 
 ### 5. Mob Reactions to Party Roles
 *   **To the Tank:** Mobs don't "stick" to them. They constantly circle, trying to get behind or flank to disrupt heavy attack focus. The tank must physically block their path and use taunts.

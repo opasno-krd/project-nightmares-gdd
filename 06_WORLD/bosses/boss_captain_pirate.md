@@ -103,7 +103,7 @@
 **2. Редкий дроп (шанс ~10%):**
 - **Сабля Пирата (Pirate's Saber):** Изогнутая сабля с потёртой рукоятью.
   - *Рецепт:* Можно изучить у кузнеца, если собрать 500 скрапа "Обломки корабельной стали".
-  - *Целая (крайне редко):* Если убить Копитана быстро (до фазы 3), есть шанс получить целую саблю с импринтом "Призрачный выпад" (быстрая атака, игнорирующая 20% брони).
+  - *Целая (крайне редко):* Целая сабля с импринтом «Призрачный выпад» (быстрая атака, игнорирующая 20% брони) выпадает, **если группа доходит до Фазы 3 быстрее заданного таймера (или укладывается в общий таймер боя)**. Если таймер провален — падает только рецепт/скрап.
 
 **3. Квестовый предмет (100% шанс):**
 - **Старый Корабельный Журнал:** Игрок относит его в гильдию исследователей. Это активирует квест: *"Последнее плаванье"* — игрок находит затонувший корабль Копитана и получает доступ к уникальному сундуку с сокровищами (золото, редкие материалы, книга "Морская Тактика").
@@ -211,9 +211,9 @@ Captain **sheds his human form** and transforms into a **floating skeleton ghost
 - **Gold Teeth:** Crafting material or sellable (rare resource).
 
 **2. Rare Drop (~10% chance):**
-- **Pirate's Saber:** Curved saber with worn handle.
-  - *Recipe:* Can be studied at blacksmith if you collect 500 scrap "Ship Steel Fragments".
-  - *Intact (extremely rare):* If you kill Captain quickly (before phase 3), there's a chance to get an intact saber with imprint "Ghost Thrust" (fast attack, ignores 20% armor).
+- **Pirate's Saber:** Curved saber with a worn handle.
+  - *Recipe:* Can be studied at the blacksmith if you collect 500 scrap "Ship Steel Fragments".
+  - *Intact (extremely rare):* The intact saber with the "Phantom Lunge" imprint (fast attack ignoring 20% armor) drops **if the party reaches Phase 3 faster than the set timer (or fits within the overall fight timer)**. If the timer is failed, only the recipe/scrap drops.
 
 **3. Quest Item (100% chance):**
 - **Old Ship's Log:** Player takes it to the explorers' guild. This activates quest: *"Last Voyage"* — player finds Captain's sunken ship and gains access to unique treasure chest (gold, rare materials, book "Naval Tactics").

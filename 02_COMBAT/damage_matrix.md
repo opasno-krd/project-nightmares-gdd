@@ -26,8 +26,23 @@
 - **Против Колющего (`K = +20%`):** `B × 1.20` → при `B = 20%` срез **24%**, при `B = 50%` срез **60%** (компенсируется критом в стыки и заносом яда в кровь).
 - **Против Дробящего (`K = +7.5%`):** `B × 1.075` → при `B = 20%` срез **21.5%**, при `B = 50%` срез **53.75%**.
 
-#### 1.4. Вторичный расчёт и локализация попадания
-Поверх процентного среза (секция 1.3) вычитается плоская защита по зонам попадания: первичный чек всегда по корпусу + сумма цифрового рейтинга защиты всех надетых слотов брони. Это отдельный шаг конвейера (см. секцию 4, шаг 3).
+#### 1.4. Двухэтапная формула физического удара (без двойного учёта корпуса)
+Удар по броне считается в два независимых этапа, чтобы корпус (нагрудник даёт основной вес защиты) не вычитался дважды — один раз в цифре и один раз в проценте.
+
+- **Этап 1 — базовый урон по броне:**
+  ```
+  Базовый_урон_по_броне = (Сила + Урон_оружия) − Суммарная_цифровая_защита
+  ```
+  где `Суммарная_цифровая_защита` = цифровой рейтинг корпуса (основной вес) + сумма цифровых рейтингов остальных надетых слотов брони. Если результат ≤ 0 — удар не пробил броню (для яда это «удар в глухие латы», заряд не расходуется).
+- **Этап 2 — процентный срез брони:**
+  ```
+  Итоговый_урон = Базовый_урон_по_броне × (1 − Итоговый_срез_брони)
+  ```
+  где для лат `Итоговый_срез_брони = B × (1 + K_типа)` (секция 1.3; `K` = +15% рубящее / +20% колющее / +7.5% дробящее). Для не-лат `Итоговый_срез_брони` берётся из матрицы секции 1.1–1.2 напрямую.
+- **Магический урон идёт мимо плоской физической защиты** (Этап 1 не применяется): он сразу идёт по Магическому Сопротивлению (секция 3), а процентные модификаторы стихий применяются на Этапе 2.
+
+#### 1.5. Вторичный расчёт и локализация попадания
+Поверх процентного среза (секция 1.3) вычитается плоская защита по зонам попадания: первичный чек всегда по корпусу + сумма цифрового рейтинга защиты всех надетых слотов брони. Это отдельный шаг конвейера (см. секцию 4, шаг 3). При этом корпус участвует в Этапе 1 (цифра) и в локализации (зона), но не дважды в одном и том же вычите — Этап 1 берёт цифровую сумму, Этап 2 берёт процентный срез.
 
 #### 1.5. Некромантия и призыв
 Не являются отдельной школой магии. Снаряды некромантии наносят **физический урон** (череп — слабый дробящий, кость — колющий) и считаются по физической матрице выше. Призыв не добавляет магический тип урона сам по себе.
@@ -101,8 +116,23 @@ Final_cut (%) = B × (1 + K_type)
 - **vs Piercing (`K = +20%`):** `B × 1.20` → at `B = 20%` the cut is **24%**, at `B = 50%` the cut is **60%** (compensated by crits into the joints and by driving poison into the bloodstream).
 - **vs Blunt (`K = +7.5%`):** `B × 1.075` → at `B = 20%` the cut is **21.5%**, at `B = 50%` the cut is **53.75%**.
 
-#### 1.4. Secondary calculation & hit localization
-On top of the percentage cut (section 1.3) a flat defense by hit zone is subtracted: the primary check is always on the torso + the sum of the digital defense rating of all equipped armor slots. This is a separate pipeline step (see section 4, step 3).
+#### 1.4. Two-Stage Physical Hit Formula (no double-counting of the torso)
+A hit against armor is calculated in two independent stages so the torso (the chestplate carries the main weight of defense) is not subtracted twice — once in the flat number and once in the percentage.
+
+- **Stage 1 — base damage against armor:**
+  ```
+  Base_damage_against_armor = (Strength + Weapon_Damage) − Total_Digital_Armor
+  ```
+  where `Total_Digital_Armor` = the digital rating of the torso (main weight) + the sum of the digital ratings of all other equipped armor slots. If the result ≤ 0 — the blow did not pierce the armor (for poison this is a "hit into solid plate"; the charge is not spent).
+- **Stage 2 — percentage armor cut:**
+  ```
+  Final_damage = Base_damage_against_armor × (1 − Final_Armor_Cut)
+  ```
+  where for plate `Final_Armor_Cut = B × (1 + K_type)` (section 1.3; `K` = +15% slashing / +20% piercing / +7.5% blunt). For non-plate the `Final_Armor_Cut` is taken directly from the matrix in sections 1.1–1.2.
+- **Magical damage skips the flat physical defense** (Stage 1 is not applied): it goes straight against Magic Resistance (section 3), and the elemental percentage modifiers are applied at Stage 2.
+
+#### 1.5. Secondary calculation & hit localization
+On top of the percentage cut (section 1.3) a flat defense by hit zone is subtracted: the primary check is always on the torso + the sum of the digital defense rating of all equipped armor slots. This is a separate pipeline step (see section 4, step 3). The torso participates in Stage 1 (the digital sum) and in localization (the zone), but not twice in the same subtraction — Stage 1 takes the digital sum, Stage 2 takes the percentage cut.
 
 #### 1.5. Necromancy & summoning
 Not a separate magic school. Necromancy projectiles deal **physical damage** (a skull — weak blunt, a bone — piercing) and are counted by the physical matrix above. Summoning does not add a magic damage type by itself.

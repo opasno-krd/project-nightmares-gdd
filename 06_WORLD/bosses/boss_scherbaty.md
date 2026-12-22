@@ -37,7 +37,8 @@
 #### Фаза 1: "Съем тебя на ужин" (100% → 70% HP)
 - Щербатый смеётся и заявляет, что съест игрока на ужин.
 - Быстро подкатывается и делает подлый удар обухом топора, отправляя игрока в режим "История".
-- **Призыв подмоги (на 70% HP):** В течение фазы, чередуя удары в режиме "История", он призывает: 1 элитного разбойника, 3 обычных бойцов и 1 громилу (с шлемом из человеческого черепа с зубами, брутальный трибал-стиль).
+- **Призыв подмоги (на 70% HP):** В течение фазы, чередуя удары в режиме "История", он призывает 5 аддов: 1 элитного разбойника, 3 обычных бойцов и 1 громилу (с шлемом из человеческого черепа с зубами, брутальный трибал-стиль).
+  - **Переход в Фазу 2:** Из 5 аддов Фазы 1 в Фазу 2 переходят **3 сильнейших** (элитный разбойник + 2 сильнейших обычных бойца). Остальные адды отступают с арены и в Фазе 2 не участвуют.
 
 #### Фаза 2: "Пир на арене" (70% → 40% HP)
 - На поле: Щербатый, 1 элитный разбойник (если выжил), 2 обычных бойца.
@@ -111,7 +112,8 @@ A special attack type. On hit, the player enters a short forced animation: knock
 #### Phase 1: "I'll eat you for dinner" (100% → 70% HP)
 - Scherbaty laughs and declares he'll eat the player for dinner.
 - Quickly rolls up and delivers a sneaky strike with the axe butt, putting the player into "Story" mode.
-- **Backup Call (at 70% HP):** Over the course of the phase, alternating with "Story" mode strikes, he summons: 1 elite bandit, 3 regular fighters, and 1 brute (with a helmet made from a human skull with teeth, brutal tribal style).
+- **Backup Call (at 70% HP):** Over the course of the phase, alternating with "Story" mode strikes, he summons 5 adds: 1 elite bandit, 3 regular fighters, and 1 brute (with a helmet made from a human skull with teeth, brutal tribal style).
+  - **Transition to Phase 2:** Of the 5 Phase-1 adds, the **3 strongest** (the elite bandit + the 2 strongest regular fighters) carry over into Phase 2. The remaining adds retreat from the arena and do not participate in Phase 2.
 
 #### Phase 2: "Feast on the Arena" (70% → 40% HP)
 - On field: Scherbaty, 1 elite bandit (if survived), 2 regular fighters.

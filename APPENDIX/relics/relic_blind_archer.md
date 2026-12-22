@@ -10,7 +10,7 @@
 *   **Привязка:** Soulbound (привязана к персонажу). Передача на твинка невозможна.
 *   **Лимит:** В инвентаре может быть только **1 реликвия** подобного класса.
 *   **Торговля:** Запрещена. Реликвию можно только выкинуть или уничтожить (без шанса поднять другим игроком).
-*   **Требование:** Надевается исключительно на **62-м уровне**.
+*   **Требование:** Надевается исключительно на **65-м уровне**.
 *   **Прокачка:** 3 уровня. Каждый уровень открывается через накопление "Очков Мастерства" (убийства из засады, дальние попадания, успешные увороты).
 
 ### 2. NPC: Слепой Стрелок (The Blind Archer)
@@ -69,7 +69,7 @@ This relic doesn't just give stats. It **fundamentally changes the game's percep
 *   **Binding:** Soulbound (bound to the character). Transfer to an alt is impossible.
 *   **Limit:** Only **1 relic** of this class can be in the inventory.
 *   **Trading:** Forbidden. The relic can only be dropped or destroyed (no chance for another player to pick it up).
-*   **Requirement:** Equipped exclusively at **level 62**.
+*   **Requirement:** Equipped exclusively at **level 65**.
 *   **Progression:** 3 levels. Each level is unlocked by accumulating "Mastery Points" (kills from ambush, long-range hits, successful dodges).
 ### 2. NPC: The Blind Archer
 An old hermit living in a remote mountain village, shrouded in eternal fog. Once the kingdom's greatest archer, he lost his sight battling a nightmare creature. Now he drinks tea, ponders existence, and seeks a successor. He does not trade. He offers three trials that test not just skill, but wisdom.

@@ -9,7 +9,7 @@
 
 ### Визуал
 - **Рост:** 3 метра. Гигантский плюшевый медведь.
-- **Глаза:** Один глаз — чёрная пуговица, висящая на ниточке. Второй глаз отсутствует (или тоже пуговица, но целая).
+- **Глаза:** Левый глаз — чёрная пуговица, висящая на ниточке. Правый глаз отсутствует (пустой). В бою правый глазница **светится багровым** (не «жёлтым» и не «фиолетовым» — именно багровым).
 - **Оружие:** Кухонный ножик в плюшевой лапке. Маленький, но острый.
 - **Тело:** На боку — заплатка, из которой торчит вата (или что-то похожее на внутренности).
 - **Движения:** Дерганые, неестественные, как у сломанной игрушки.
@@ -93,7 +93,7 @@
 
 ### Режим "Аркада" (Упрощённый)
 - Нет фаз. Медведь сразу в состоянии фазы 3 (призывает хлопушки).
-- Нет режима "История" — только стандартные атаки, но очень болезненные.
+- В «Аркаде» Фаза 3 идёт **без отброса «Истории»** — только стандартные атаки без скриптовой анимации отбрасывания (но очень болезненные).
 - Проверка позиционирования и уклонения от хлопушек.
 
 ---
@@ -125,7 +125,7 @@ It is not evil in the human sense. It is **pain given form**. And this pain dema
 
 ### Visual
 - **Height:** 3 meters. Giant plush bear.
-- **Eyes:** One eye is a black button hanging by a thread. The second eye is missing (or also a button, but intact).
+- **Eyes:** The left eye is a black button hanging on a thread. The right eye is missing (empty). In combat the right eye socket **glows crimson** (not "yellow" and not "purple" — specifically crimson).
 - **Weapon:** Kitchen knife in a plush paw. Small but sharp.
 - **Body:** A patch on the side, with cotton (or something resembling innards) sticking out.
 - **Movements:** Jerky, unnatural, like a broken toy.
@@ -209,7 +209,7 @@ The Bear's remaining eye begins to **glow** (red or purple). It starts muttering
 
 ### "Arcade" Mode (Simplified)
 - No phases. The Bear is immediately in phase 3 state (summons poppers).
-- No "Story" mode — only standard attacks, but very painful.
+- In "Arcade" Phase 3 runs **without the "Story" knockback** — only standard, very painful attacks.
 - Test of positioning and dodging poppers.
 
 ---

@@ -5,6 +5,8 @@
 ### Философия: Физическая логика и Тактическая Глубина
 Матрица урона построена на здравом смысле. Нет абстрактных цифр, есть логика взаимодействия материалов. DoT-эффекты и алхимия жестко привязаны к типу оружия и броне, превращая бой в тактические шахматы.
 
+**Важно:** Алхимия, яды и контроль зоны вынесены в отдельный файл [`02_COMBAT/alchemy_and_poisons.md`](02_COMBAT/alchemy_and_poisons.md). Здесь остаются только матрицы урона и статусные эффекты; уникальный блок про Метамую Склянку, отравление колчана и типы ядов живёт в файле алхимии.
+
 ### 1. Классы Брони и Физический Урон
 *   **Тяжелая / Ультратяжелая (Паладины, Танки, Рыцари):** 
     *   *Рубящий (Slashing):* Отличная защита (0.5x). Меч соскальзывает или застревает.
@@ -33,22 +35,6 @@ DoT не существуют в вакууме. Их сила зависит о
     *   *От Колющего (Piercing):* **Идеальное проникновение.** Яд вводится в кровоток, игнорируя броню. Отравленная рапира — имба против танков.
     *   *От Рубящего/Дробящего (Slashing/Blunt):* **Поверхностное.** Яд остается на поверхности. Бесполезен против тяжелых лат (просто вытирается). Эффективен против легкой брони и роб.
 
-### 4. Алхимия, Яды и Контроль Зоны (Area Denial)
-Яд — это грязная работа плутов и алхимиков, требующая тактического применения.
-
-*   **Метамая Склянка (AoE Газ):**
-    *   *Анти-Хил Зона:* Пока персонаж в облаке, **естественная регенерация и лечение зельями полностью блокируются**. Токсин нейтрализует хил.
-    *   *Респираторный дистресс:* Вдох газа вызывает кашель (стан/замедление, прерывает касты).
-    *   *Эффект "Внутренний дискомфорт" (Тяжелая броня):* Газ попадает внутрь герметичных лат и не выветривается. -50% к регену выносливости, 10% шанс кашля при получении физ. урона.
-    *   *Контрплей (Сопротивление Яду):* Высокий резист (от книг, бижутерии, еды) позволяет игнорировать блокировку хила и спокойно лечиться прямо в облаке.
-*   **Нанесение на Оружие (Weapon Coating):**
-    *   Дает **10-15 попаданий** (или длится 2 минуты). Урон = Физ. урон + DoT яда. Подчиняется правилам Матрицы (Колющий = внутрь, Рубящий = снаружи).
-*   **Отравление Колчана (Poisoned Quiver):**
-    *   Лучник окунает наконечники. Вся партия стрел (до 500 шт) получает яд. Урон яда чуть ниже, чем с клинка (баланс дистанции), но идеально для режима "Навесом".
-*   **Типы Ядов:**
-    *   *Накопительные (Stacking):* (Напр. Белладонна). Каждое попадание усиливает DoT или продлевает время (до капа в 3 стека). Для долгих боев с боссами.
-    *   *Острые (Acute):* (Напр. Сыворотка Гадюки). Мгновенный мощный урон при первом попадании. Повторное нанесение не стакается, а лишь **освежает таймер**. Для burst-урона и PvP.
-
 ---
 
 ## English
@@ -56,10 +42,12 @@ DoT не существуют в вакууме. Их сила зависит о
 ### Philosophy: Physical Logic & Tactical Depth
 The damage matrix is built on common sense. No abstract numbers, just material interaction logic. DoTs and alchemy are strictly tied to weapon and armor types, turning combat into tactical chess.
 
+**Important:** Alchemy, poisons and area denial have been moved to a dedicated file [`02_COMBAT/alchemy_and_poisons.md`](02_COMBAT/alchemy_and_poisons.md). This file keeps only the damage matrices and status effects; the unique block about the Meta-Vial, poisoned quiver and poison types lives in the alchemy file.
+
 ### 1. Armor Classes & Physical Damage
 *   **Heavy / Ultra-Heavy (Paladins, Tanks, Knights):** 
     *   *Slashing:* Excellent defense (0.5x). Swords glance off or get stuck.
-    *   *Blunt:* Good defense against light blunt, but heavy hammers cause **Stamina Drain** and stagger.
+    *   *Blunt:* Good defense against light blunt, but heavy hammers cause **Stamina Drain** and stagger, even if HP doesn't drop heavily.
     *   *Piercing:* **Weak defense** (1.3x). Crossbow bolts or stilettos punch through joint gaps, ignoring armor.
 *   **Light / Medium (Agility, Bards, Rogues, Hunters):**
     *   *Defense:* Balanced (1.0x) against Slashing, Blunt, and Piercing. Main bonus is high mobility to dodge.
@@ -83,19 +71,3 @@ DoTs do not exist in a vacuum. Their strength depends on the weapon type that in
 *   **Poison:**
     *   *From Piercing:* **Perfect Penetration.** Poison is injected into the bloodstream, ignoring armor. A poisoned rapier is imba against tanks.
     *   *From Slashing/Blunt:* **Surface Poisoning.** Poison stays on the surface. Useless against heavy plate (just wipes off). Effective against light armor and robes.
-
-### 4. Alchemy, Poisons & Area Denial
-Poison is dirty work for rogues and alchemists, requiring tactical application.
-
-*   **Throwable Vial (AoE Gas):**
-    *   *Anti-Heal Zone:* While inside the cloud, **natural regen and potion healing are completely blocked**. Toxin neutralizes heals.
-    *   *Respiratory Distress:* Inhaling gas causes coughing (stun/slow, interrupts casts).
-    *   *Heavy Armor "Chafing" Debuff:* Gas gets trapped inside airtight plate. -50% stamina regen, 10% chance to cough on physical hit.
-    *   *Counterplay (Poison Resistance):* High resistance (from books, jewelry, food) allows ignoring the heal block and healing safely inside the cloud.
-*   **Weapon Coating:**
-    *   Provides **10-15 hits** (or lasts 2 mins). Damage = Phys. damage + Poison DoT. Follows Matrix rules (Piercing = internal, Slashing = surface).
-*   **Poisoned Quiver:**
-    *   Archer dips arrowheads. The whole batch (up to 500) gets poisoned. Poison DoT is slightly lower than blades (ranged balance), but perfect for "Arcing" mode.
-*   **Poison Types:**
-    *   *Accumulative (Stacking):* (e.g., Belladonna). Each hit increases DoT or extends duration (up to a 3-stack cap). For long boss fights.
-    *   *Acute (Single-shot):* (e.g., Viper Serum). Instant heavy damage on first hit. Reapplying does not stack, it only **refreshes the timer**. For burst damage and PvP.
