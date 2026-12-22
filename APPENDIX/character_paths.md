@@ -29,7 +29,7 @@
 Стать магом нельзя «случайно», просто подобрав посох. Магия — это элитарное знание, требующее инвестиций.
 
 **Механика вступления:**
-1. **Физический визит:** Игрок должен найти Гильдию Магов в городе.
+1. **Физический визит:** Игрок должен найти отделение Гильдии Магов — базовый филиал в стартовой деревне, штаб-квартира и высшие круги в городе с 20-го уровня.
 2. **Вступительный взнос:** Оплата «Членского билета» и атрибутов (остроконечная шапа, мантия). Сумма существенна для новичка (например, 5000g).
 3. **Покупка знаний:** Базовые книги заклинаний покупаются отдельно у торговцев Гильдии.
 
@@ -66,7 +66,7 @@ The hero returns to their native village to their grandmother (villages have no 
 One cannot become a mage "by accident" just by picking up a staff. Magic is elite knowledge requiring investment.
 
 **Initiation Mechanics:**
-1. **Physical Visit:** Player must find the Mage's Guild in a city.
+1. **Physical Visit:** The player must find a Mage's Guild branch — a basic branch in the starting village, and the headquarters and higher circles in a city starting at level 20.
 2. **Initiation Fee:** Payment for "Membership Card" and attributes (pointy hat, robes). The sum is substantial for a newbie (e.g., 5000g).
 3. **Purchasing Knowledge:** Basic spell books are bought separately from Guild merchants.
 

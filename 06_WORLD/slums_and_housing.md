@@ -42,6 +42,12 @@
 *   **Уровень 5: Знатный Род (Поселение).** Клан превращается в родовое гнездо. Строится в строго определенных точках карты. **Каждый 5-й клан обязан отвоевать место** под поселение (PvP/PvE). Бафф **«Узы крови»**: +7.5% к HP, +10% к длительности бафов, +10% к урону в группе с соклановцами. В поселении работают Кузнец, Зачарователь, Магазин. Лидер формирует локальную медиану цен на скупку ресурсов.
     *   *PvP-зоны:* «Узы крови» (и любые другие боевые баффы клана) **не действуют в PvP-зонах** — только в PvE. Вне PvP-зон бонус урона в группе с соклановцами не применяется.
 
+### 4.1. Источники пополнения казны клана (Treasury Faucets)
+Финансовый цикл второго контура замыкается следующими источниками (вывод золота из казны на руки игроку или альту невозможен — казна только тратит на содержание Родового гнезда и оптовые закупки):
+- **Прямые добровольные взносы** золота от участников клана в казну (односторонний канал: внести золото в казну можно, вывести из казны на руки игроку или альту — нельзя).
+- **Автоматический клановый налог** (настраиваемый лидером 0–15%) с золота, добытого соклановцами за выполнение контрактов Гильдии приключенцев и убийство мировых/инстансовых боссов.
+- **Прибыль от продажи** скрафченных в мастерских Родового гнезда расходников, стрел и экипировки на аукционе или через торговые караваны — выручка с таких лотов поступает напрямую на счёт казны клана.
+
 ---
 
 ## English
@@ -85,3 +91,9 @@ Joining a player clan is promoted through **concrete, practical benefits**. Crea
     *   *PvP zones:* clan combat buffs (+5%..+10% HP/damage at levels 4–5) are **disabled in PvP zones** (open world between cities, caravan zones, arenas, sieges). This protects the 55–64 combat plateau: a clan boost must not turn a duel into a stomp. In PvE (dungeons, bosses, farming) the buffs work at full strength.
 *   **Level 5: Noble House (Settlement).** The clan becomes a noble lineage. Built in strictly defined map locations. **Every 5th clan must conquer a spot** for their settlement (PvP/PvE). Buff: **"Blood Ties"**: +7.5% HP, +10% buff duration, +10% damage in a group with clanmates. The settlement features a Blacksmith, Enchanter, and Shop. The Leader sets local median prices for resource purchasing.
     *   *PvP zones:* "Blood Ties" (and any other clan combat buffs) **do not apply in PvP zones** — only in PvE. Outside PvP zones the clan-group damage bonus is not applied.
+
+### 4.1. Clan Treasury Faucets
+The financial cycle of the second contour is closed by the following sources (gold cannot be withdrawn from the treasury to a player or an alt — the treasury only spends on Noble House upkeep and wholesale purchases):
+- **Direct voluntary donations** of gold from clan members into the treasury (a one-way channel: gold can be contributed to the treasury, but cannot be withdrawn from the treasury to a player or an alt).
+- **Automatic clan tax** (configurable by the leader, 0–15%) on gold earned by clanmates for completing Adventurers' Guild contracts and killing world/instance bosses.
+- **Profit from sales** of consumables, arrows, and gear crafted in the Noble House workshops, sold on the auction house or via trade caravans — the proceeds from such listings go directly to the clan treasury account.
