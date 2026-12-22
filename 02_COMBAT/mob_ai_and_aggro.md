@@ -1,6 +1,6 @@
 # ИИ Мобов, Аггро и Тактика Боя / Mob AI, Aggro & Combat Tactics
 
-## 🇷🇺 Русский
+## Русский
 
 ### Философия: Тактическая Бойня, а не "Тык-Тык"
 Бой в игре напоминает жестокие, тактические схватки (в духе *No Rest for the Wicked*). Это не обмен цифрами урона, а управление дистанцией, стаминой, позиционированием и прерывание действий врага. Мобы — умные тактические единицы, а не болванки на привязи.
@@ -44,7 +44,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Philosophy: Tactical Brawl, Not "Click-Click"
 Combat resembles brutal, tactical skirmishes (akin to *No Rest for the Wicked*). It's not about trading damage numbers, but managing distance, stamina, positioning, and interrupting enemies. Mobs are smart tactical units, not tethered dummies.

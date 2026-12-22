@@ -1,6 +1,6 @@
 # Трущобы, Жилье и Клановая Система / Slums, Housing & Clan System
 
-## 🇷🇺 Русский
+## Русский
 
 ### Философия: Из грязи в князи и Цена Кровати
 Мир жесток, и система не прощает слабости. Путь героя начинается не с триумфа, а с предательства системы. Жилье и кланы — это не просто косметика, это главный "золотой сток" (Gold Sink) и мотивация для объединения.
@@ -39,7 +39,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Philosophy: Rags to Riches and The Price of a Bed
 The world is harsh, and the system shows no mercy. The hero's journey begins not with triumph, but with betrayal by the system. Housing and clans are not just cosmetics; they are the primary "Gold Sink" and motivation for uniting.

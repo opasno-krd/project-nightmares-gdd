@@ -1,6 +1,6 @@
 # Босс: Щербатый (Scherbaty "The Toothless") / Boss: Scherbaty
 
-## 🇷🇺 Русский
+## Русский
 
 ### Лор: От Казармы до Каннибализма
 Настоящее имя утеряно. Кличку "Щербатый" получил ещё на обучении: кормили в казарме плохо, он был выходцем из нищей деревни, получил в зубы и потерял передний. Так его и запомнили.
@@ -65,7 +65,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Lore: From Barracks to Cannibalism
 Real name lost. Nicknamed "Scherbaty" (The Toothless) during training: poor rations, came from a poor village, got punched and lost a front tooth. That's how they remembered him.

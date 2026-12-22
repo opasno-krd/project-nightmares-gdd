@@ -1,6 +1,6 @@
 # Броня и Пассивные Книги: Техника и Выживание / Armor & Passive Books
 
-## 🇷🇺 Русский
+## Русский
 
 ### Философия: Мастерство вместо Цифр
 Мы отказываемся от скучных требований «Сила 50 для лат». Экипировка требует не статов, а **знания техники**, которое дают пассивные книги.
@@ -37,7 +37,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Philosophy: Mastery Over Stats
 We reject boring "Strength 50 for plate" requirements. Equipment requires not stats, but **knowledge of technique**, provided by passive books.

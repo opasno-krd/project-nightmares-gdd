@@ -1,6 +1,6 @@
 # Реликвия: Повязка Слепца (Blind Archer's Blindfold) / Relic: Blind Archer's Blindfold
 
-## 🇷🇺 Русский
+## Русский
 
 ### Философия: Потеряй зрение — обрети истину
 Эта реликвия не просто дает статы. Она **фундаментально меняет восприятие игры** для лучника, превращая его из "стандартного ДД" в мастера эхолокации и интуиции.
@@ -59,7 +59,7 @@
 	
 ---
 
-## 🇬🇧 English
+## English
 
 ### Philosophy: Lose Your Sight — Gain the Truth
 This relic doesn't just give stats. It **fundamentally changes the game's perception** for the archer, turning them from a "standard DPS" into a master of echolocation and intuition.

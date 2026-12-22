@@ -1,6 +1,6 @@
 # Дальний бой и Система Колчана / Ranged Combat & Quiver System
 
-## 🇷🇺 Русский
+## Русский
 
 ### Философия: Тактическая адаптация без физики
 Мы отказываемся от сложной баллистики и упреждения. Дальний бой — это мгновенный отклик, управление дистанцией и адаптация под тип брони врага.
@@ -34,7 +34,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Philosophy: Tactical Adaptation Without Physics
 We reject complex ballistics and leading targets. Ranged combat is about instant feedback, distance management, and adapting to enemy armor types.

@@ -1,6 +1,6 @@
 # Боевая система / Combat System
 
-## 🇺 Русский
+## Русский
 
 ### Управление
 - **WASD** — движение
@@ -27,7 +27,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Controls
 - **WASD** — movement

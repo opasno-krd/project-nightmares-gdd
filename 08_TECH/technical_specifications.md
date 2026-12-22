@@ -1,6 +1,6 @@
 # Технические Спецификации / Technical Specifications
 
-## 🇷🇺 Русский
+## Русский
 
 ### Философия: Классика встречает Современные Стандарты
 Игра сочетает в себе хардкорные механики классических RPG с современной визуальной подачей и надежной сетевой архитектурой, защищающей экономику.
@@ -28,7 +28,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Philosophy: Classic Meets Modern Standards
 The game combines hardcore classic RPG mechanics with modern visual presentation and robust network architecture designed to protect the economy.

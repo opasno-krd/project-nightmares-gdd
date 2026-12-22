@@ -1,6 +1,6 @@
 # География Мира: Одно Королевство и Тени Кошмаров / World Geography
 
-## 🇷🇺 Русский
+## Русский
 
 ### Философия: Функциональность и Атмосфера
 Мы не создаем симулятор картографа. Мир разделен на четкие, функциональные зоны, которые служат геймплею, лору и экономической логистике. 
@@ -22,7 +22,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Philosophy: Functionality & Atmosphere
 We are not building a cartographer simulator. The world is divided into clear, functional zones that serve gameplay, lore, and economic logistics.

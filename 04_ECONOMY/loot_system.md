@@ -1,6 +1,6 @@
 # Система Лута и Социальный Контракт / Loot System & Social Contract
 
-## 🇷🇺 Русский
+## Русский
 
 ### Философия: Лут — это не автоматика, это доверие
 Мы отказываемся от тепличных механик (автопати, телепорты в группу, автоматическое распределение). Лут — это социальный контракт между игроками, требующий физической встречи, договоренностей и ответственности.
@@ -41,7 +41,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Philosophy: Loot is Not Automation, It's Trust
 We reject温室 mechanics (auto-party, teleport-to-group, automatic distribution). Loot is a social contract between players, requiring physical meetings, agreements, and responsibility.

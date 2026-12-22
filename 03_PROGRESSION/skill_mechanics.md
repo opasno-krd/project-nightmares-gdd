@@ -1,6 +1,6 @@
 # Механика Навыков и Книг: Ограниченное Познание / Skill Mechanics: Limited Comprehension
 
-## 🇷🇺 Русский
+## Русский
 
 ### Философия: Боль выбора и Эволюция
 Игрок не может "выучить всё". У него есть жесткий лимит очков навыков (Skill Points, SP). Чтобы выучить новое, нужно **забыть** старое. Это создает постоянную, осмысленную дилемму: потерять ли мне +15% к защите от старой книги ради нового мощного АОЕ-заклинания?
@@ -37,7 +37,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Philosophy: The Pain of Choice & Evolution
 The player cannot "learn everything". They have a strict limit of Skill Points (SP). To learn something new, they must **forget** something old. This creates a constant, meaningful dilemma: do I lose +15% defense from my old book to get a new powerful AoE spell?

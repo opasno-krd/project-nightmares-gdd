@@ -1,6 +1,6 @@
 # Дебаффы и Статусы / Debuffs & Status Effects
 
-## 🇷🇺 Русский
+## Русский
 
 ### Философия: Мгновенное считывание и Точность
 В динамичном бою игрок должен мгновенно оценивать угрозу, но при этом иметь доступ к точным цифрам. Система построена на комбинации **формы (иконка)**, **цвета (рамка угрозы)** и **текста (процент под иконкой)**.
@@ -16,13 +16,13 @@
 ### 2. Визуальное отображение и Сила эффекта (Severity Tiers)
 Каждый дебафф отображается в виде **иконки**, под которой **четким, контрастным шрифтом указан процент** (например, "5%"). Контур иконки меняет цвет для мгновенной оценки угрозы издалека:
 
-*   🟡 **Светло-желтый (Легкий):** 
+*    **Светло-желтый (Легкий):** 
     *   *Отображение:* Иконка + "1.5% - 3.8%" (для DoT) или "до 10%" (для замедления).
-*   🟠 **Ярко-желтый / Оранжевый (Средний):** 
+*    **Ярко-желтый / Оранжевый (Средний):** 
     *   *Отображение:* Иконка + "4% - 6.5%" (для DoT) или "до 17%" (для замедления).
-*   🔴 **Светло-красный (Мощный):** 
+*    **Светло-красный (Мощный):** 
     *   *Отображение:* Иконка + "6.6% - 7.5%" (для DoT) или "до 22%" (для замедления).
-*   🟥 **Багрово-красный (Эпический):** 
+*    **Багрово-красный (Эпический):** 
     *   *Отображение:* Иконка + "7.6% - 10%" (для DoT) или "до 27%" (для замедления).
 
 ### 3. Особое правило для Потери контроля
@@ -38,7 +38,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Philosophy: Instant Readability & Precision
 In dynamic combat, players must instantly assess threats while having access to exact numbers. The system is built on a combination of **shape (icon)**, **color (threat border)**, and **text (percentage below the icon)**.
@@ -54,13 +54,13 @@ Each status has a unique, easily recognizable icon:
 ### 2. Visual Display & Severity Tiers
 Each debuff is displayed as an **icon** with the **percentage value clearly written below it** (e.g., "5%"). The icon's border changes color for instant threat assessment from a distance:
 
-*   🟡 **Light Yellow (Minor):** 
+*    **Light Yellow (Minor):** 
     *   *Display:* Icon + "1.5% - 3.8%" (for DoT) or "up to 10%" (for slow).
-*   🟠 **Bright Yellow / Orange (Moderate):** 
+*    **Bright Yellow / Orange (Moderate):** 
     *   *Display:* Icon + "4% - 6.5%" (for DoT) or "up to 17%" (for slow).
-*   🔴 **Light Red (Severe):** 
+*    **Light Red (Severe):** 
     *   *Display:* Icon + "6.6% - 7.5%" (for DoT) or "up to 22%" (for slow).
-*   🟥 **Crimson Red (Epic):** 
+*    **Crimson Red (Epic):** 
     *   *Display:* Icon + "7.6% - 10%" (for DoT) or "up to 27%" (for slow).
 
 ### 3. Special Rule for Loss of Control

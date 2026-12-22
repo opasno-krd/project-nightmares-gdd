@@ -1,6 +1,6 @@
 # Кузнец, Дроп и Система Рецептов / Blacksmith, Loot & Recipe System
 
-## 🇷🇺 Русский
+## Русский
 
 ### Философия: Честная Экономика, Логика Добычи и Мастерство
 Всё в этом мире имеет цену. Мы создаем прозрачную экономику, где ценность моба всегда понятна игроку, а качество лута зависит от скилла, а не от удачи.
@@ -47,7 +47,7 @@
 
 ---
 
-## 🇬 English
+## English
 
 ### Philosophy: Honest Economy, Logical Loot & Mastery
 Everything in this world has a price. We create a transparent economy where the value of a mob is always clear to the player, and loot quality depends on skill, not luck.

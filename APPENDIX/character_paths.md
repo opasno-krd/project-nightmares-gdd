@@ -1,6 +1,6 @@
 # Пути развития персонажа / Character Paths
 
-## 🇷 Русский
+## Русский
 
 ### Осознанный выбор класса
 Игрок не ограничен жестким выбором класса на старте. Все начинают как "Искатель приключений" (Болванка) с доступом к базовым физическим навыкам. Специализация — это результат накопления ресурсов и принятия решений.
@@ -22,7 +22,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Conscious Class Choice
 Players are not restricted by a rigid class choice at the start. Everyone begins as an "Adventurer" (Blank Slate) with access to basic physical skills. Specialization is the result of resource accumulation and decision-making.

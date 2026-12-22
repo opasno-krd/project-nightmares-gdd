@@ -1,6 +1,6 @@
 # Босс: Плюшевый Кошмар (Plush Nightmare) / Boss: Plush Nightmare
 
-## 🇷🇺 Русский
+## Русский
 
 ### Лор: Порождение Кошмара на Кладбище
 Это не животное и не монстр в привычном смысле. Это **воплощение кошмара**, рождённого из горя родителей, потерявших детей. Разлом на старом кладбище выплюнул его в мир, и теперь он бродит по детским могилам, бормоча: *"Я отомщу за каждого из вас..."*
@@ -107,7 +107,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Lore: Nightmare Spawn on the Graveyard
 This is not an animal or a monster in the usual sense. It is a **nightmare embodiment**, born from the grief of parents who lost their children. A rift in the old graveyard spat it into the world, and now it roams the children's graves, muttering: *"I will avenge every one of you..."*

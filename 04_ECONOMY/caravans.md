@@ -1,6 +1,6 @@
 # Клановые Караваны и Динамическая Экономика / Clan Caravans & Dynamic Economy
 
-## 🇷🇺 Русский
+## Русский
 
 ### Философия: Живая Логистика и Органичное PvP
 Эта система связывает раннюю и позднюю стадии игры, создавая живой рынок, органичные PvP-конфликты и постоянный отток золота (Gold Sink). Ресурсы физически перемещаются по карте, порождая естественные точки конфликта.
@@ -41,7 +41,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Philosophy: Living Logistics & Organic PvP
 This system connects early and late game, creating a living market, organic PvP conflicts, and a constant Gold Sink. Resources physically move across the map, creating natural points of conflict.

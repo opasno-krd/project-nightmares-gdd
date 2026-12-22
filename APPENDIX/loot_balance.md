@@ -1,6 +1,6 @@
 # Баланс лута и стартовая мощь / Loot Balance & Starter Power
 
-## 🇷🇺 Русский
+## Русский
 
 ### Философия "Стартовой Имбы"
 Игра поощряет находчивость на низких уровнях, давая шанс выбить предмет, который кажется всемогущим. Однако этот эффект временен и служит обучающим инструментом.
@@ -22,7 +22,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Philosophy of "Starter Imba"
 The game rewards resourcefulness at low levels by allowing players to find items that seem almighty. However, this effect is temporary and serves as a learning tool.

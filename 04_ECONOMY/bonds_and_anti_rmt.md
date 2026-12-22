@@ -1,6 +1,6 @@
 # Система Уз и Защита Экономики / Bonds System & Anti-RMT
 
-## 🇷🇺 Русский
+## Русский
 
 ### Философия: Доверие зарабатывается временем
 Система «Уз» (Bonds) поощряет настоящую социализацию и совместную игру. Лимиты на передачу ресурсов растут пропорционально времени, проведенному вместе, делая RMT (Real Money Trading) и ботоводство экономически невыгодными из-за колоссальных затрат времени.
@@ -36,7 +36,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Philosophy: Trust is Earned Through Time
 The "Bonds" system encourages genuine socialization and co-op play. Resource transfer limits grow proportionally to the time spent together, making RMT (Real Money Trading) and botting economically unviable due to massive time costs.

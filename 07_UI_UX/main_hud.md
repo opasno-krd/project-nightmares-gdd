@@ -1,6 +1,6 @@
 # Главный HUD игрока / Main Player HUD
 
-## 🇷🇺 Русский
+## Русский
 
 ### Философия дизайна
 Мы не изобретаем велосипед. Мы берем проверенные временем решения (Diablo-подобный пояс и плавающий инвентарь) и подкручиваем их под нашу механику. Главный принцип: **минимум визуального шума, максимум информации**. Инвентарь — это плавающее окно справа, которое **НЕ перекрывает** нижний HUD, оставляя его всегда видимым.
@@ -31,7 +31,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Design Philosophy
 We don't reinvent the wheel. We take time-tested solutions (Diablo-like belt and floating inventory) and tweak them for our mechanics. Main principle: **minimum visual noise, maximum information**. The inventory is a floating window on the right that does **NOT overlap** the bottom HUD, keeping it always visible.

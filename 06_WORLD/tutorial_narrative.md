@@ -1,6 +1,6 @@
 # Кинематографичное Обучение: Душа и Сталь / Cinematic Tutorial: Soul and Steel
 
-## 🇷 Русский
+## Русский
 
 Этот сценарий — не просто туториал. Это эмоциональная привязка. Игрок должен полюбить Варгуса, чтобы его смерть разорвала сердце и заставила сжимать мышь до хруста.
 
@@ -35,7 +35,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 This scenario is not just a tutorial. It is an emotional anchor. The player must love Vargus so that his death tears their heart out and makes them grip the mouse until their knuckles turn white.
 

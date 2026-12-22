@@ -1,6 +1,6 @@
 # Лор и Фракции: Кошмар Спящего Бога / Lore & Factions: The Sleeping God's Nightmare
 
-## 🇷🇺 Русский
+## Русский
 
 ### Философия мира: Я или часть кошмара?
 Главный вопрос, на который игра не дает ответа: **Этот мир реален, или я — лишь фрагмент сна того, кого мы называем Богом?** Подземелья, монстры, аномалии — это не просто "зло". Это **проявления кошмаров Спящего**, просачивающиеся в реальность через трещины в его разуме.
@@ -34,7 +34,7 @@
 
 ### 4. Семь Помощников: Имена и Сферы / The Seven Attendants: Names and Spheres
 
-**🇷🇺 Русский**
+** Русский**
 Когда Бог уснул, его 7 Помощников, которые должны были поддерживать мир в равновесии, не выдержали бремени свободы. Их сферы деятельности исказились, и они решили устранить «босса», чтобы самим править этим миром. У каждого есть имя и своя доминирующая сфера, которая пошла по темному пути.
 
 1. **Архикус (Archikus) — Сфера: Порядок, Структура, Металлы, Земля.**
@@ -63,7 +63,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### World Philosophy: Am I or Part of the Nightmare?
 The central question the game never answers: **Is this world real, or am I merely a fragment of the dream of the one we call God?** Dungeons, monsters, anomalies — these are not just "evil". They are **manifestations of the Sleeping God's nightmares**, leaking into reality through cracks in his mind.

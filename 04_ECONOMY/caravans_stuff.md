@@ -1,6 +1,6 @@
 # Механика Караванов, Тюков и Залогов / Caravan, Bales & Deposit Mechanics
 
-## 🇷🇺 Русский
+## Русский
 
 ### 1. Физика Тюков и Вместимость
 Тюки — это физические 3D-объекты, необходимые для логистики любых ресурсов.
@@ -28,7 +28,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### 1. Bale Physics & Capacity
 Bales are physical 3D objects required for resource logistics.

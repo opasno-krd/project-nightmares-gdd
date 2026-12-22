@@ -1,6 +1,6 @@
 # Система Человечности и Репутации / Humanity & Reputation System
 
-## 🇷🇺 Русский
+## Русский
 
 ### Философия: Репутация — это не цифра, это твоя сущность
 В этом мире репутация не сбрасывается по щелчку. Это постепенная потеря или обретение человечности. Высокая репутация делает персонажа визуально здоровым и уважаемым, низкая — превращает его в изгоя, а в крайних случаях — в монстра.
@@ -42,7 +42,7 @@
 	
 ---
 
-## 🇬🇧 English
+## English
 
 ### Philosophy: Reputation is Not a Number, It's Your Essence
 In this world, reputation doesn't reset with a click. It is a gradual loss or gain of humanity. High reputation makes the character visually healthy and respected, while low reputation turns them into an outcast, and in extreme cases, a monster.

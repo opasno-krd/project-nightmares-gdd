@@ -1,6 +1,6 @@
 # Система Расходников: Искусство Баланса и Риска / Consumables System: Balance & Risk
 
-## 🇷🇺 Русский
+## Русский
 
 ### Философия: Само-балансирующаяся экономика
 Мы отказываемся от статичных цифр лечения. Эффективность зелий масштабируется от уровня персонажа. Дешевые зелья естественным образом устаревают, заставляя игрока инвестировать в более дорогие аналоги. Это создает стабильный, предсказуемый отток золота (Gold Sink).
@@ -43,7 +43,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Philosophy: Self-Balancing Economy
 We reject static healing numbers. Potion effectiveness scales with the character's level. Cheap potions naturally become obsolete, forcing the player to invest in more expensive alternatives. This creates a stable, predictable Gold Sink.

@@ -1,6 +1,6 @@
 # Матрица Урона, Статусы и Алхимия / Damage Matrix, Status Effects & Alchemy
 
-## 🇷🇺 Русский
+## Русский
 
 ### Философия: Физическая логика и Тактическая Глубина
 Матрица урона построена на здравом смысле. Нет абстрактных цифр, есть логика взаимодействия материалов. DoT-эффекты и алхимия жестко привязаны к типу оружия и броне, превращая бой в тактические шахматы.
@@ -51,7 +51,7 @@ DoT не существуют в вакууме. Их сила зависит о
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Philosophy: Physical Logic & Tactical Depth
 The damage matrix is built on common sense. No abstract numbers, just material interaction logic. DoTs and alchemy are strictly tied to weapon and armor types, turning combat into tactical chess.

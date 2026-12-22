@@ -1,6 +1,6 @@
 # Экология Мира и Философия Боссов / World Ecology & Boss Philosophy
 
-## 🇷🇺 Русский
+## Русский
 
 ### Философия: Контраст Обыденного и Сюрреалистичного
 Мир разделен на две четкие зоны восприятия: привычная, но суровая реальность вокруг цивилизации, и вывернутый наизнанку сюрреалистичный ужас вблизи Разломов (трещин в разуме Бога).
@@ -32,7 +32,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Philosophy: The Contrast of the Mundane and the Surreal
 The world is divided into two distinct zones of perception: the familiar, harsh reality around civilization, and the inside-out, surreal horror near the Rifts (cracks in the God's mind).

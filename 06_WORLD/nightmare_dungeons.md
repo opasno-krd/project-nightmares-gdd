@@ -1,6 +1,6 @@
 # Кошмары и Разломы: Динамические Подземелья / Nightmares & Rifts: Dynamic Dungeons
 
-## 🇷🇺 Русский
+## Русский
 
 ### Философия: Тактика вместо Затыкивания
 Кошмары (Разломы) — это не просто "еще одно подземелье". Это живые, динамические зоны, где мобы используют ману, элитники рождаются из смерти игрока, а сложность адаптируется под контекст. Данж рассчитан на группу, но аккуратное соло возможно для опытных игроков.
@@ -40,7 +40,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Philosophy: Tactics Over Zerging
 Nightmares (Rifts) are not just "another dungeon". They are living, dynamic zones where mobs use mana, elites are born from player death, and difficulty adapts to context. The dungeon is designed for a group, but careful soloing is possible for experienced players.

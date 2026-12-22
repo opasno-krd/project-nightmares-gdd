@@ -1,6 +1,6 @@
 # Босс: Копитан Пиратов (Captain of the Damned) / Boss: Captain of the Damned
 
-## 🇷🇺 Русский
+## Русский
 
 ### Лор: Предательство и Возвращение
 Его имя забыто, но команда помнит. Когда-то он был капитаном корабля, но его люди предали его во время шторма — оставили умирать на рифах, забрав сокровища. Но смерть не приняла его. Он вернулся в виде призрака, **всех до смерти забил** и возглавил своё последнее плаванье — уже по кошмарам.
@@ -101,7 +101,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Lore: Betrayal and Return
 His name is forgotten, but the crew remembers. Once he was a ship captain, but his men betrayed him during a storm — left him to die on the reefs, taking the treasures. But death did not accept him. He returned as a ghost, **killed them all to death**, and led his last voyage — already through nightmares.

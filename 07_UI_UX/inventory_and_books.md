@@ -1,6 +1,6 @@
 # Инвентарь и Меню Книг Навыков / Inventory & Skill Books Menu
 
-## 🇷🇺 Русский
+## Русский
 
 ### Философия: Сетка и Анатомия
 Инвентарь — это классическая, понятная сетка в стиле Diablo. Меню книг навыков использует анатомический интерфейс для атмосферы, но механически опирается только на уровневые ограничения, чтобы избежать сложностей с балансировкой.
@@ -42,7 +42,7 @@
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Philosophy: Grid and Anatomy
 The inventory is a classic, intuitive Diablo-style grid. The Skill Books menu uses an anatomical interface for atmosphere, but mechanically relies only on level restrictions to avoid balancing complexities.
