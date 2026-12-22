@@ -34,7 +34,10 @@
 - [**07_UI_UX**](07_UI_UX/) — сеточный инвентарь, анатомическое меню книг (6 слотов + Реликвия) и индикация статусов.
 - [**08_TECH**](08_TECH/) — архитектура UE5, серверная логика и оптимизация.
 - [**APPENDIX**](APPENDIX/) — нарративный старт Странника, баланс экипировки и эндгейм-реликвии.
-- [**OPEN_QUESTIONS**](OPEN_QUESTIONS.md) — открытые вопросы для плейтестов и вертикального среза (кап Уз на 30-й/90-й день, репликация кувырков и хитбоксов, кривая TTK, тайминги сабли Капитана).
+
+Корневые файлы:
+- [**EXECUTIVE_SUMMARY.md**](EXECUTIVE_SUMMARY.md) — концентрированная системная выжимка GDD для лидов и продюсеров (2 минуты чтения).
+- [**OPEN_QUESTIONS.md**](OPEN_QUESTIONS.md) — открытые вопросы для плейтестов и вертикального среза (кап Уз на 30-й/90-й день, репликация кувырков и хитбоксов, кривая TTK, тайминги сабли Капитана).
 
 ### Ключевые механики
 
@@ -65,9 +68,10 @@ A Game Design Document for a hardcore isometric Action-RPG with psychological ho
 - [**07_UI_UX**](07_UI_UX/) — grid inventory, anatomical skill book menu (6 body slots + Relic), and status indicators.
 - [**08_TECH**](08_TECH/) — UE5 architecture, authoritative server logic, and optimization.
 - [**APPENDIX**](APPENDIX/) — Wanderer narrative intro, equipment balance, and endgame relics.
-- [**OPEN_QUESTIONS**](OPEN_QUESTIONS.md) — open questions for playtests and the vertical slice (Bonds caps on day 30/90, roll/hitbox replication, TTK curve, Captain's saber timings).
-- [**OPEN_QUESTIONS**](OPEN_QUESTIONS.md) — open questions for playtests and the vertical slice (Bonds daily caps, netcode replication of rolls/hitboxes, TTK curve, boss timing windows).
-- [**OPEN_QUESTIONS**](OPEN_QUESTIONS.md) — open questions for playtests and the vertical slice (Bonds daily caps, netcode replication of rolls/hitboxes, TTK curve, boss timing windows).
+
+Root files:
+- [**EXECUTIVE_SUMMARY.md**](EXECUTIVE_SUMMARY.md) — condensed system-level GDD digest for leads and producers (2-minute read).
+- [**OPEN_QUESTIONS.md**](OPEN_QUESTIONS.md) — open questions for playtests and the vertical slice (Bonds daily caps on day 30/90, roll/hitbox replication, TTK curve, Captain's saber timings).
 
 ### Core Mechanics
 

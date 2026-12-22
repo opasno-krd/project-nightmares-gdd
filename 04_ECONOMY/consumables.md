@@ -26,9 +26,7 @@
 
 ### 4. Фляга Арлекина / Слёзы Мавроди (Harlequin's Flask) — Казино
 Уникальное хай-лвл зелье. Это не просто лечение, это ставка на выживание и удачу, которая напрямую влияет на урон игрока.
-*   **Мгновенный хил:** Рандом от **25% до 48%** (среднее ~36.5%). Диапазон намеренно **сдвинут ниже эталона «Слезы Девы» (~43.3% на 65-м уровне)**: Фляга — это «казино», а не топ-хил; средний выход слабее рейдового эталона, зато есть шанс на удачный ролл выше него.
-*   **Доотхил (DoT):** 1 секунда (2 тика по 0.5 сек). Очень быстрый burst-хил, так как на эндгейме нельзя стоять на месте.
-*   **Формула одного тика:** `(Уровень персонажа / 4) * Множитель` (Множитель: рандом от 1.0 до 1.7).
+*   **Мгновенный хил (исключительно instant):** Фляга Арлекина даёт исключительно мгновенное случайное восстановление от **25% до 48%** макс. HP (среднее значение ~36.5% HP). Никакой DoT-составляющей у Фляги нет: тики `(Уровень персонажа / 4) * Множитель` и «2 тика по 0.5 сек» полностью удалены из описания и формулы. Диапазон намеренно **сдвинут ниже эталона «Слезы Девы» (~43.3% на 65-м уровне)**: Фляга — это «казино», а не топ-хил; средний выход слабее рейдового эталона, зато есть шанс на удачный ролл выше него.
 *   **Вторичный эффект: Рулетка Урона (Damage Roulette):**
     *   При использовании зелье накладывает случайный модификатор к итоговому урону персонажа.
     *   *Диапазон:* От **-7%** до **+3%** (шаг 1%). Значение роллится один раз простым рандомом в этих пределах.
@@ -71,9 +69,7 @@ Top-tier potion for difficult bosses and high levels.
 
 ### 4. Harlequin's Flask / Mavrodi's Tears — The Casino
 A unique high-level potion. This is not just healing; it is a gamble on survival and luck that directly affects the player's damage output.
-*   **Instant Heal:** Random from **25% to 48%** (average ~36.5%). The range is deliberately **shifted below the "Virgin's Tear" benchmark (~43.3% at level 65)**: the Flask is a "casino", not a top heal; the average output is weaker than the raid benchmark, but there is a chance for a lucky roll above it.
-*   **Heal over Time (DoT):** 1 second (2 ticks of 0.5 sec each). A very fast burst heal, as standing still in the endgame is impossible.
-*   **Formula per tick:** `(Character Level / 4) * Multiplier` (Multiplier: random from 1.0 to 1.7).
+*   **Instant Heal (exclusively instant):** the Harlequin's Flask gives exclusively an instant random restore from **25% to 48%** of max HP (average value ~36.5% HP). The Flask has no DoT component at all: the `(Character Level / 4) * Multiplier` ticks and the "2 ticks of 0.5 sec" are fully removed from the description and the formula. The range is deliberately **shifted below the "Virgin's Tear" benchmark (~43.3% at level 65)**: the Flask is a "casino", not a top heal; the average output is weaker than the raid benchmark, but there is a chance for a lucky roll above it.
 *   **Secondary Effect: Damage Roulette:**
     *   Upon use, the potion applies a random modifier to the character's total damage output.
     *   *Range:* From **-7%** to **+3%** (1% step). The value is rolled once via simple random within these limits.

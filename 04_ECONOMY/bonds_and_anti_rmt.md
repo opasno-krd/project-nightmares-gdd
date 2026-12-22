@@ -41,9 +41,13 @@
 *   **Защита от Лаундринга (Median Check):** Если цена лота превышает медианную рыночную цену за последние 6 часов на 250% и более, система либо блокирует лот, либо применяет к нему **налог 90%**.
 *   **Метка «Коммерческий»:** Предметы, купленные на аукционе, можно перепродавать на аукционе (с повторным налогом), но их **запрещено передавать через прямой трейд**, чтобы разорвать цепочку отмывания золота.
 
----
+### 4. Клановая казна и анти-RMT (второй экономический контур)
+Клановая казна — второй экономический контур, полностью изолированный от прямой выдачи золота на руки игрокам: казна не может выдать золото персонажу напрямую (исключает слив средств на альтов и RMT через казну). Средства казны тратятся исключительно на содержание Родового гнезда (стрелы, расходники, починка оборудования) и на оптовую закупку материалов для крафта из городских пулов — пулы формируются из скрапметалла и сырья, реально сданного городским вендорам новичками и игроками. Закупленная партия доставляется в Родовое гнездо физическим клановым караваном по открытому миру (с риском перехвата в PvP-зоне).
 
-## English
+### 4. Clan Treasury & Anti-RMT (Second Economic Contour)
+The clan treasury is the second economic contour, fully isolated from direct gold payouts to players: the treasury cannot issue gold to a character directly (this excludes draining funds to alts and RMT through the treasury). Treasury funds are spent exclusively on the upkeep of the Noble House (arrows, consumables, equipment repairs) and on wholesale purchase of crafting materials from city pools — the pools are formed from scrap metal and raw materials actually sold to city vendors by newcomers and players. The purchased batch is delivered to the Noble House by a physical clan caravan across the open world (with the risk of interception in a PvP zone).
+
+---
 
 ### Philosophy: Trust is Earned Through Time
 The "Bonds" system encourages genuine socialization and co-op play. Resource transfer limits grow proportionally to the time spent together, making RMT (Real Money Trading) and botting economically unviable due to massive time costs.

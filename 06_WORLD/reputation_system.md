@@ -20,6 +20,7 @@
 Когда репутация падает до **−20**, персонаж превращается в **Демона** под прямым управлением игрока (осознанная опция для отчаявшихся PK-игроков, а не автоматический «гейм-овер»):
 - **Статы:** урон удваивается (`Базовый_урон × 2`), но **броня падает до 0** (все процентные срезы и плоская защита отключаются).
 - **Интерфейс:** карта мира и миникарта отключаются. Все вокруг — и мобы, и игроки — отображаются как **красные враждебные цели**. Отмыть карму на мобах нельзя: счётчик репутации заморожен на −20 на всё время формы.
+- **Жёсткая изоляция (анти-абуз «карманного Демона»):** при переходе в Форму Демона персонаж автоматически исключается из группы/рейда, не может вступать в группы, не получает исцеление и баффы от других игроков, а городская стража атакует его без предупреждения. Это исключает абуз с «карманным Демоном» под хилом ПК-сквада.
 - **Таймер:** если Демона не убьют за **10 минут**, он начинает терять HP (тик каждые 2 сек) и погибает сам по истечении таймера.
 - **Смерть и Искупление:** при смерти Демона выпадает **100% надетого оружия** (броня не выпадает — она была поглощена телом в момент превращения). После гибели репутация возвращается на **−19** (персонаж перестаёт быть всеобщим рейдовым боссом), но он получает перманентную метку **«Искупление»**: стандартная отмывка кармы (мобы/квесты/боссы) закрывается навсегда, остаётся только тяжёлое искупление (см. исключение в `06_WORLD/nightmare_dungeons.md`).
 - **Выход из формы** только через смерть (в бою или по 10-минутному таймеру). Самостоятельная отмена недоступна.
@@ -66,18 +67,19 @@ In this world, reputation doesn't reset with a click. It is a gradual loss or ga
 *   **Outcast (-1 to -19):** Suspicious figure. City guards will not let you into capitals (must use slums or backroads). Vendor prices are 10-15% higher. Clan blacksmiths and traders are reluctant to deal with you, offering worse terms.
 *   **Distorted (-20):** The final step before the abyss.
 
-### 1.2. The -20 Mechanic: Curse of Distortion / Demon Form
-When reputation falls to **-20**, the character turns into a **Demon** under direct player control (a deliberate option for desperate PK players, not an automatic "game over"):
-- **Stats:** damage doubles (`Base_Damage × 2`), but **armor drops to 0** (all percentage cuts and flat defense are disabled).
-- **Interface:** the world map and minimap are turned off. Everything around — both mobs and players — is shown as **red hostile targets**. Karma cannot be washed on mobs: the reputation counter is frozen at -20 for the whole duration of the form.
-- **Timer:** if the Demon is not killed within **10 minutes**, it begins losing HP (a tick every 2 sec) and dies on its own when the timer expires.
-- **Death and Expiation:** on death the Demon drops **100% of equipped weapons** (armor does not drop — it was absorbed by the body at the moment of transformation). After death reputation returns to **-19** (the character stops being a world raid boss), but they receive a permanent **"Expiation"** mark: standard karma washing (mobs/quests/bosses) is closed forever, leaving only the hard path of atonement (see the exception in `06_WORLD/nightmare_dungeons.md`).
-- **Exiting the form** is only possible through death (in combat or via the 10-minute timer). Self-cancel is unavailable.
-
 ### 1.1. Guard Check Priority at the City Entrance ("Clothes Before Reputation")
 A unified check sequence at the city entrance:
 1.  **Slums Mode (closed hub/dungeon for the poor):** While the character wears the Slums' rags and has no money, the guards within the entrance radius turn them back into the closed Slums zone, until they earn enough for proper clothing (the Vargus cycle for 3 gold).
 2.  **Outer World:** Once the character is dressed and has entered the main world, the **reputation check** works at the city gates (Outcasts `-1..-19` are not let into the capitals).
+
+### 1.2. The -20 Mechanic: Curse of Distortion / Demon Form
+When reputation falls to **-20**, the character turns into a **Demon** under direct player control (a deliberate option for desperate PK players, not an automatic "game over"):
+- **Stats:** damage doubles (`Base_Damage × 2`), but **armor drops to 0** (all percentage cuts and flat defense are disabled).
+- **Interface:** the world map and minimap are turned off. Everything around — both mobs and players — is shown as **red hostile targets**. Karma cannot be washed on mobs: the reputation counter is frozen at -20 for the whole duration of the form.
+- **Hard Isolation (anti-abuse of the "pocket Demon"):** upon entering Demon Form the character is automatically removed from the party/raid, cannot join groups, receives no healing or buffs from other players, and city guards attack on sight without warning. This excludes the abuse of a "pocket Demon" kept alive under the heals of a PK squad.
+- **Timer:** if the Demon is not killed within **10 minutes**, it begins losing HP (a tick every 2 sec) and dies on its own when the timer expires.
+- **Death and Expiation:** on death the Demon drops **100% of equipped weapons** (armor does not drop — it was absorbed by the body at the moment of transformation). After death reputation returns to **-19** (the character stops being a world raid boss), but they receive a permanent **"Expiation"** mark: standard karma washing (mobs/quests/bosses) is closed forever, leaving only the hard path of atonement (see the exception in `06_WORLD/nightmare_dungeons.md`).
+- **Exiting the form** is only possible through death (in combat or via the 10-minute timer). Self-cancel is unavailable.
 
 ### 2. "Escalation of Aggression" Mechanic (The 5-Minute Rule)
 The system distinguishes between "one-time revenge" and "serial griefing", punishing the latter with mathematical cruelty.
