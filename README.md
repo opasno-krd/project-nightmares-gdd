@@ -1,6 +1,6 @@
 # Project Nightmares: Game Design Document
 
-**Автор:** @overmind_krd (tg) | **Роль:** Systems / Combat / Economy Game Designer
+**Автор:** @overmind_krd (tg) | **Роль:** Systems / Combat / Economy Game Designer  
 **Движок:** Unreal Engine 5 (Concept) | **Локация:** Россия (Remote / Relocation)
 
 **Для лидов и продюсеров / For Leads & Producers:** [Системная выжимка на 2 минуты / 2-Minute Executive Summary](EXECUTIVE_SUMMARY.md)
@@ -13,15 +13,15 @@
 
 ### Структура репозитория
 
-- **01_PHILOSOPHY** — базовые принципы дизайна, дефицит ресурсов и баланс.
-- **02_COMBAT** — физическая и магическая матрица урона, локализация попаданий, алхимия, ИИ мобов.
-- **03_PROGRESSION** — путь Странника от деревни до реликвий (1–65 ур.), книги навыков и респек.
-- **04_ECONOMY** — система Уз (анти-RMT), правило 24 часов, ваучеры наставника, клановые караваны.
-- **05_CRAFTING** — дроп скрапом, сборка чертежей, региональные кузнецы и перенос свойств.
-- **06_WORLD** — лор, религии, социальный фильтр Трущоб, репутация, логистика и три уникальных босса.
-- **07_UI_UX** — сеточный инвентарь, анатомическое меню книг (6 слотов + Реликвия) и индикация статусов.
-- **08_TECH** — архитектура UE5, серверная логика и оптимизация.
-- **APPENDIX** — нарративный старт Странника, баланс экипировки и эндгейм-реликвии.
+- [**01_PHILOSOPHY**](01_PHILOSOPHY/) — базовые принципы дизайна, дефицит ресурсов и баланс.
+- [**02_COMBAT**](02_COMBAT/) — физическая и магическая матрица урона, локализация попаданий, алхимия, ИИ мобов.
+- [**03_PROGRESSION**](03_PROGRESSION/) — путь Странника от деревни до реликвий (1–65 ур.), книги навыков и респек.
+- [**04_ECONOMY**](04_ECONOMY/) — система Уз (анти-RMT), правило 24 часов, ваучеры наставника, клановые караваны.
+- [**05_CRAFTING**](05_CRAFTING/) — дроп скрапом, сборка чертежей, региональные кузнецы и перенос свойств.
+- [**06_WORLD**](06_WORLD/) — лор, религии, социальный фильтр Трущоб, репутация, логистика и три уникальных босса.
+- [**07_UI_UX**](07_UI_UX/) — сеточный инвентарь, анатомическое меню книг (6 слотов + Реликвия) и индикация статусов.
+- [**08_TECH**](08_TECH/) — архитектура UE5, серверная логика и оптимизация.
+- [**APPENDIX**](APPENDIX/) — нарративный старт Странника, баланс экипировки и эндгейм-реликвии.
 
 ### Ключевые механики
 
@@ -43,15 +43,15 @@ A Game Design Document for a hardcore isometric Action-RPG with psychological ho
 
 ### Repository Structure
 
-- **01_PHILOSOPHY** — core design pillars, resource scarcity, and balance philosophy.
-- **02_COMBAT** — physical and magical damage matrix, hit localization, alchemy, and mob AI.
-- **03_PROGRESSION** — the Wanderer's journey from village to relics (lvl 1–65), skill books, and respec.
-- **04_ECONOMY** — the Bonds system (anti-RMT), 24-hour trade rule, mentor vouchers, and clan caravans.
-- **05_CRAFTING** — scrap-based drops, blueprint assembly, regional blacksmiths, and property transfer.
-- **06_WORLD** — lore, religions, the Slums social filter, reputation, traversal, and three unique bosses.
-- **07_UI_UX** — grid inventory, anatomical skill book menu (6 body slots + Relic), and status indicators.
-- **08_TECH** — UE5 architecture, authoritative server logic, and optimization.
-- **APPENDIX** — Wanderer narrative intro, equipment balance, and endgame relics.
+- [**01_PHILOSOPHY**](01_PHILOSOPHY/) — core design pillars, resource scarcity, and balance philosophy.
+- [**02_COMBAT**](02_COMBAT/) — physical and magical damage matrix, hit localization, alchemy, and mob AI.
+- [**03_PROGRESSION**](03_PROGRESSION/) — the Wanderer's journey from village to relics (lvl 1–65), skill books, and respec.
+- [**04_ECONOMY**](04_ECONOMY/) — the Bonds system (anti-RMT), 24-hour trade rule, mentor vouchers, and clan caravans.
+- [**05_CRAFTING**](05_CRAFTING/) — scrap-based drops, blueprint assembly, regional blacksmiths, and property transfer.
+- [**06_WORLD**](06_WORLD/) — lore, religions, the Slums social filter, reputation, traversal, and three unique bosses.
+- [**07_UI_UX**](07_UI_UX/) — grid inventory, anatomical skill book menu (6 body slots + Relic), and status indicators.
+- [**08_TECH**](08_TECH/) — UE5 architecture, authoritative server logic, and optimization.
+- [**APPENDIX**](APPENDIX/) — Wanderer narrative intro, equipment balance, and endgame relics.
 
 ### Core Mechanics
 
