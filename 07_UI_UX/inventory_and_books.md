@@ -34,7 +34,7 @@
 1. **1 ур. (старт, 3 книги):** *Левая рука, Правая рука, Грудь*.
 2. **30 ур. (+2 книги = 5):** *Живот (Кор), Ноги*.
 3. **55 ур. (+1 книга = 6):** *Голова* (финальная книга для доводки билда).
-4. **60 ур. (7-й слот):** открывается слот **«Реликвия»** рядом с силуэтом персонажа — отдельный 7-й слот рядом со слотом «Голова», он не заменяет шлем. Это гибридный универсальный слот (дает атаку, защиту, навыки или меняет механики). На 60 ур. слот разблокируется в UI как цель («морковка»), а на **65 ур.** в него можно вставить сам предмет-реликвию.
+4. **60 ур. (7-й слот):** открывается слот **«Реликвия»** рядом со слотом «Голова» — отдельный 7-й слот рядом со слотом «Голова», он не заменяет шлем. Это гибридный универсальный слот (дает атаку, защиту, навыки или меняет механики). На 60 ур. слот разблокируется в UI как цель («морковка»), а на **65 ур.** в него можно вставить сам предмет-реликвию.
 
 ### 3. Таймеры и Визуализация (24 часа и Кровотечение)
 - **Таймер 24 часов:** В углу иконки предмета в инвентаре появляется тонкая цветная полоска. Зеленая (свежий дроп) -> Желтая (прошло 12 часов) -> Красная (осталось <1 часа). По истечении 24 часов вещь получает статус «Частичная привязка» (жёлтый замочек): P2P-трейд закрывается, продажа на аукционе возможна только с Ваучером продажи.
@@ -76,7 +76,7 @@ When the player clicks on an equipped book, it opens in the interface exactly on
 1. **Lvl 1 (start, 3 books):** *Left Hand, Right Hand, Chest*.
 2. **Lvl 30 (+2 books = 5):** *Stomach (Core), Legs*.
 3. **Lvl 55 (+1 book = 6):** *Head* (final book for build tuning).
-4. **Lvl 60 (7th slot):** the **"Relic"** slot unlocks next to the character silhouette — a separate 7th slot next to the "Head" slot, it does not replace the helmet. This is a hybrid universal slot (grants attack, defense, skills, or changes mechanics). At lvl 60 the slot unlocks in the UI as a goal ("carrot"), and at **lvl 65** the relic item itself can be inserted.
+4. **Lvl 60 (7th slot):** the **"Relic"** slot unlocks next to the "Head" slot — a separate 7th slot next to the "Head" slot, it does not replace the helmet. This is a hybrid universal slot (grants attack, defense, skills, or changes mechanics). At lvl 60 the slot unlocks in the UI as a goal ("carrot"), and at **lvl 65** the relic item itself can be inserted.
 
 ### 3. Timers & Visualization (24 Hours & Bleeding)
 - **24-Hour Timer:** A thin colored bar appears in the corner of the item icon. Green (fresh drop) -> Yellow (12 hours passed) -> Red (<1 hour left). After 24 hours the item receives the "Partial Bind" status (yellow lock): P2P trade closes, auction sale is possible only with a Sale Voucher.

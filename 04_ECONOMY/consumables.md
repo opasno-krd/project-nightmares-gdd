@@ -36,9 +36,9 @@
 *   **UI и Нотификация:** При использовании на экране появляется четкая всплывающая подсказка: 
     *   *"Восстановлено [X]% HP. Модификатор урона: [Y]%"* (например, "+2% ATK" или "-5% ATK"). Цвет текста меняется: зеленый для плюса, красный для минуса.
 *   **Эффект на 65-м уровне:** 
-    *   *Плохой ролл:* ~25% HP (нижняя граница нового диапазона) и -7% к урону. Игрок выжил на минимуме, DPS просел — вайп на таймере босса реален.
-    *   *Хороший ролл:* ~48% HP (верхняя граница) и +3% к урону. Выше эталона «Слезы» на этом уровне — редкая удача, ради неё и пьют Флягу.
-*   **Цена (фиксированная):** **1500g** у вендора — ровно половина от «Слезы Девы» (3000g). Правило: Фляга дешевле эталона в 2 раза, лечит в среднем слабее (~36.5% против ~43.3%), но оставляет шанс на ролл выше эталона. Платишь меньше — получаешь казино, а не гарантию.
+    *   *Плохой ролл:* ~25% HP (нижняя граница актуального диапазона 25–48%) и -7% к урону. Игрок выжил на минимуме, DPS просел — вайп на таймере босса реален.
+    *   *Хороший ролл:* ~48% HP (верхняя граница) и +3% к урону. Лишь незначительно превышает стабильный рейдовый эталон «Слезы Девы» (43.3% на 65-м уровне) — редкая удача, ради неё и пьют Флягу.
+*   **Цена (фиксированная):** **1500g** у вендора — ровно половина от «Слезы Девы» (3000g). Правило: Фляга дешевле эталона в 2 раза, лечит в среднем слабее (~36.5% против ~43.3%), но оставляет шанс на ролл выше эталона. Даже максимальный прок Фляги (48%) лишь незначительно превышает эталон, а в среднем рулетка уступает ему, поэтому для прогресса в хай-энд рейдах 60–65 ур. выгодна гарантированная «Слеза Девы» за 3000g. Платишь меньше — получаешь казино, а не гарантию.
 	
 ### 5. Правило Глубины Пояса
 Все зелья стакаются до 20 000 единиц. В поясе (быстрый доступ) хранится максимум 2 единицы каждого типа. Когда первая выпивается, вторая мгновенно занимает её место.
@@ -81,9 +81,9 @@ A unique high-level potion. This is not just healing; it is a gamble on survival
 *   **UI & Notification:** Upon use, a clear pop-up appears on the screen: 
     *   *"Restored [X]% HP. Damage Modifier: [Y]%"* (e.g., "+2% ATK" or "-5% ATK"). Text color changes: green for a bonus, red for a penalty.
 *   **Effect at Level 65:** 
-    *   *Bad Roll:* ~25% HP (the new range floor) and -7% damage. The player survived on the bare minimum, DPS dropped — a wipe on the boss timer is real.
-    *   *Good Roll:* ~48% HP (the new range ceiling) and +3% damage. Above the "Virgin's Tear" benchmark at this level — a rare luck worth drinking the Flask for.
-*   **Price (fixed):** **1500g** from the vendor — exactly half of "Virgin's Tear" (3000g). Rule: the Flask is 2x cheaper than the benchmark, heals weaker on average (~36.5% vs ~43.3%), but keeps a chance to roll above the benchmark. You pay less — you get a casino, not a guarantee.
+    *   *Bad Roll:* ~25% HP (the floor of the current 25–48% range) and -7% damage. The player survived on the bare minimum, DPS dropped — a wipe on the boss timer is real.
+    *   *Good Roll:* ~48% HP (the ceiling) and +3% damage. Only slightly above the stable raid benchmark of "Virgin's Tear" (43.3% at level 65) — a rare luck worth drinking the Flask for.
+*   **Price (fixed):** **1500g** from the vendor — exactly half of "Virgin's Tear" (3000g). Rule: the Flask is 2x cheaper than the benchmark, heals weaker on average (~36.5% vs ~43.3%), but keeps a chance to roll above the benchmark. Even the Flask's maximum proc (48%) only slightly exceeds the benchmark, while on average the roulette falls short of it; therefore, for progression in high-end raids at levels 60–65, the guaranteed "Virgin's Tear" for 3000g is the profitable choice. You pay less — you get a casino, not a guarantee.
 	
 ### 5. Belt Depth Rule
 All potions stack up to 20,000 units. The belt (quick access) stores a maximum of 2 units of each type. When the first is consumed, the second instantly takes its place.

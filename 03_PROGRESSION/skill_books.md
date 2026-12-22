@@ -18,7 +18,7 @@
 - **7 SP на старте** (1-й уровень, распределяются во время обучения).
 - **64 SP за уровни 2–65** (+1 за каждый уровень со 2-го по 65-й включительно).
 - **5 SP за два восхождения:** +2 при 1-м восхождении (30 ур.) и +3 при 2-м восхождении (60 ур.).
-- **Итого:** `7 + 64 + 2 + 3 = 76 SP` — ровно 76 очков на максимальном уровне (65 ур.).
+- **Итого:** `7 + 64 + 2 + 3 = 76 SP` (7 на старте + 64 за уровни 2–65 + 2 за 1-е восхождение на 30 ур. + 3 за 2-е восхождение на 60 ур.) — ровно 76 очков на максимальном уровне (65 ур.).
 
 ### Ресет («Сфера Забвения»)
 Каноническое имя ресет-сферы — **«Сфера Забвения»** (не «Белая Сфера»). Сброс статов и навыков стоит фиксированные 100 золота у Инструктора. Это не «налог на передумал», а символическая плата за обучение. **Сфера Забвения сбрасывает вложенные SP, но не уничтожает книги.** Пресеты билдов открываются только на максимальном уровне (65 ур.).
@@ -46,7 +46,7 @@ Sum check across levels and ascensions:
 - **7 SP at start** (level 1, allocated during training).
 - **64 SP for levels 2–65** (+1 for each level from 2nd through 65th inclusive).
 - **5 SP for two ascensions:** +2 at the 1st ascension (lvl 30) and +3 at the 2nd ascension (lvl 60).
-- **Total:** `7 + 64 + 2 + 3 = 76 SP` — exactly 76 points at max level (lvl 65).
+- **Total:** `7 + 64 + 2 + 3 = 76 SP` (7 at start + 64 for levels 2–65 + 2 for 1st Ascension at Lv. 30 + 3 for 2nd Ascension at Lv. 60) — exactly 76 points at max level (lvl 65).
 
 ### Respec (The Sphere of Forgetting)
 The canonical name of the respec sphere is **"The Sphere of Forgetting"** (not "The White Sphere"). Resetting stats and skills costs a fixed 100 gold from the Instructor. This is not a "tax for changing your mind", but a symbolic fee for retraining. **The Sphere of Forgetting drops invested SP but does not destroy books.** Build presets unlock only at max level (lvl 65).

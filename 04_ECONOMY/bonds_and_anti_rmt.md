@@ -11,7 +11,7 @@
 *   **Уровень 0 (Знакомые):** Добавлены в друзья. 
     *   *Лимит золота:* **0g**. Прямой трейд и посылки запрещены.
 *   **Уровень 1 (Соратники):** Достигается после **4 часов** совместной игры в пати + убийство **1 босса**.
-    *   *Лимит золота:* Базовые **150g** за одну сделку.
+    *   *Лимит золота:* Базовые **150g** в сутки.
     *   *Разблокировка:* Открывает прямой трейд.
 *   **Уровень 2 (Побратимы):** Достигается после **12 часов** совместной игры в пати + убийство **3 боссов**.
     *   *Лимит золота:* 150g (база) + 250g (бонус за 12 часов) = **400g**. Это **дневной кап на пару игроков (в сутки)**, а не лимит «за одну сделку»: после исчерпания 400g в текущий день новые передачи золота между этой парой блокируются до следующего суточного цикла.
@@ -37,7 +37,7 @@
 *   **По истечении 24 часов:** Вещь получает статус **«Частичная привязка»** (жёлтый замочек в UI). P2P-трейд закрывается. Продажа на аукционе возможна только при использовании **Ваучера продажи**.
 *   **Ваучер продажи:** Выдаётся игроку-убийце (уровень самого убийцы не важен), если он убивает босса в группе с персонажем, чей уровень **не более чем на 5 уровней ниже уровня босса**. Ваучер снимает жёлтый замок для выставления старой вещи на аукцион.
     *   *Ваучер Наставника — только за реальную помощь:* соло-игрок, убивший босса в одиночку (без низкоуровневого напарника в группе), **ваучер не получает**. Это осознанный социальный рычаг: награда выдаётся только за помощь новичкам, а не за соло-фарм. Одиночки не остаются без наград за босса вообще (дроп и золото идут как обычно), но именно Ваучер продажи — это плата за социализацию.
-*   **Налог:** Аукционный дом забирает **15%** от итоговой суммы. Это делает массовый трансфер золота через аукцион математически убыточным.
+*   **Налог:** Аукционный дом забирает **5–15%** от итоговой суммы. Это делает массовый трансфер золота через аукцион математически убыточным.
 *   **Защита от Лаундринга (Median Check):** Если цена лота превышает медианную рыночную цену за последние 6 часов на 250% и более, система либо блокирует лот, либо применяет к нему **налог 90%**.
 *   **Метка «Коммерческий»:** Предметы, купленные на аукционе, можно перепродавать на аукционе (с повторным налогом), но их **запрещено передавать через прямой трейд**, чтобы разорвать цепочку отмывания золота.
 
@@ -54,7 +54,7 @@ Relationships start at Level 0. The gold transfer limit in direct trade grows sm
 *   **Level 0 (Acquaintances):** Added as friends.
     *   *Gold Limit:* **0g**. Direct trade and parcels are disabled.
 *   **Level 1 (Comrades):** Achieved after **4 hours** of shared party play + killing **1 boss**.
-    *   *Gold Limit:* Base **150g** per transaction.
+    *   *Gold Limit:* Base **150g** per day.
     *   *Unlocks:* Direct Trade.
 *   **Level 2 (Blood Brothers):** Achieved after **12 hours** of shared party play + killing **3 bosses**.
     *   *Gold Limit:* 150g (base) + 250g (12h bonus) = **400g**. This is a **daily cap per player pair (per 24h)**, not a "per transaction" limit: once 400g is exhausted on the current day, further gold transfers between that pair are blocked until the next daily cycle.
@@ -80,6 +80,6 @@ Trading whole items (excluding materials, consumables, recipes, scrap, and books
 *   **After 24 hours:** The item receives the **"Partial Bind"** status (yellow lock in UI). P2P trade closes. Auction sale is possible only with a **Sale Voucher**.
 *   **Sale Voucher:** Granted to the killing player (the killer's own level does not matter) if they kill a boss in a party with a character whose level is **no more than 5 levels below the boss level**. The voucher removes the yellow lock for listing an old item on the auction.
     *   *Mentor Voucher — only for real help:* a solo player who kills a boss alone (without a low-level companion in the party) **does not receive the voucher**. This is a deliberate social lever: the reward is granted only for helping newcomers, not for solo farming. Solo players are not left without boss rewards altogether (drops and gold proceed as usual), but the Sale Voucher specifically is the price of socialization.
-*   **Tax:** The Auction House takes a **15%** cut. This makes mass gold transfer via auction mathematically unprofitable.
+*   **Tax:** The Auction House takes a **5–15%** cut. This makes mass gold transfer via auction mathematically unprofitable.
 *   **Anti-Laundering Protection (Median Check):** If a listing price exceeds the 6-hour median market price by 250% or more, the system either blocks the listing or applies a **90% tax**.
 *   **"Commercial" Tag:** Items bought on the auction house can be resold on the auction house (with the tax applied again), but they **cannot be transferred via direct trade**, breaking the gold laundering chain.

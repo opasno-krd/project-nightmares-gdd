@@ -18,7 +18,7 @@
 
 ### 1. Сводная кривая прогрессии (1–65 уровни, пул 76 SP)
 
-Прогрессия построена вокруг экономического выбора пути на старте, жёсткого кризиса ресурсов на 30-м уровне и боевого плато на 55–64 уровнях (чтобы разница в 1–2 уровня не превращала эндгейм-PvP в избиение).
+Прогрессия построена вокруг экономического выбора пути на старте, жёсткого кризиса ресурсов на 30-м уровне и боевого плато на 55–64 уровнях (чтобы разница в 1–2 уровня не превращала эндгейм-PvP в избиение). Формула пула: `7 + 64 + 2 + 3 = 76 SP` (7 на старте + 64 за уровни 2–65 + 2 за 1-е восхождение на 30 ур. + 3 за 2-е восхождение на 60 ур.).
 
 - **Уровни 1–19 (Деревенская песочница):** единый старт «Странником» без выбора класса в меню. После туториала герой получает ржавый некомплектный нагрудник деда (−20% физ. урона, −10% скорости) и сам определяет свой путь: продаёт его в деревенском сельпо за стартовый капитал на вступление в Гильдию Магов (5000g) или разбирает на чертёж и перековывает в сталь. На 20-м уровне срабатывает мягкий потолок наград.
 - **Уровень 20 (Путёвка в Город):** квест от Старосты с фиксированной наградой и рекомендацией в городское отделение Гильдии приключенцев.
@@ -58,7 +58,7 @@
                 ▼
         [ОБОРОТ ЗОЛОТА МЕЖДУ ИГРОКАМИ]
         Прямой P2P-трейд и почта — только в пределах суточного капа Уз (150g / 400g / 650g / 900g…).
-        Аукцион — с комиссией 5–15% (выше медианы на 250% → налог 90% или блок лота).
+        Аукцион — комиссия строго 5–15% (выше медианы на 250% → налог 90% или блок лота).
         Золото привязано к персонажу: нельзя в Общий сундук аккаунта, нельзя выбросить на землю.
                 │
                 ▼
@@ -69,7 +69,7 @@
     Поэтапная перековка ржавого железа в сталь + ремонт у кланового кузнеца.
     Устаревающие по уровню зелья (формулы с max(0, …) обнуляют тики к 30+ уровню).
     Сгорающие при удалении книги (SP остаётся в свободном пуле, книга уничтожается).
-    Комиссия аукциона — 5–15% (массовый трансфер золота математически убыточен).
+    Комиссия аукциона — строго 5–15% (массовый трансфер золота математически убыточен).
   ```
 
 - **Узы (Bonds):** лимит передачи золота и ценностей между игроками привязан к таймеру совместной игры в группе, делая продажу валюты «с нуля» экономически невозможной.
@@ -77,7 +77,7 @@
 - **Правило 24 часов и Ваучеры:** выбитая целая экипировка свободна для P2P-трейда и аукциона первые 24 часа. После этого она получает частичную привязку (жёлтый замок) и выставляется на 7-дневный аукцион только при наличии Ваучера продажи (выдаётся высокоуровневому игроку за помощь в убийстве босса новичку не более чем на 5 уровней ниже босса). После P2P-передачи вещь намертво привязывается к аккаунту (Account Bound).
 - **Анти-буст на боссах:** вход в инстанс босса персонажем более чем на 5 уровней ниже босса запускает превентивный ваншот в кат-сцене без возможности воскрешения.
 - **Фарм элиток и лайков:** моб мутирует в Элиту только при непустом инвентаре у погибшего и не более 1 раза на спавн; после смерти дебафф «Слабая кровь» на 15 минут блокирует повторную мутацию. Лайки после данжа капаются на **+3 репутации в день**, повторный лайк от того же игрока — не чаще раза в 7 дней.
-- **Устаревающие расходники:** формулы зелий (например, `(30 − Уровень) / 2.5`) делают дешёвые банки неэффективными к мид-гейму, создавая постоянный Gold Sink. Глубина пояса ограничена 2 зельями каждого типа.
+- **Устаревающие расходники:** формулы зелий (например, `(30 − Уровень) / 2.5`) делают дешёвые банки неэффективными к мид-гейму, создавая постоянный Gold Sink. Глубина пояса ограничена 2 зельями каждого типа. Смерть накладывает дебафф «Пережитый ужас» на 15 минут.
 
 ### 3. Боевая математика и физическая логика
 
@@ -104,7 +104,7 @@
 
 ### 1. Progression Curve (Levels 1–65, 76 SP Pool)
 
-Progression is anchored by an economic class choice at the start, a four-way resource bottleneck at level 30, and a flat combat plateau across levels 55–64 so a 1–2 level gap never turns endgame PvP into a one-sided stomp.
+Progression is anchored by an economic class choice at the start, a four-way resource bottleneck at level 30, and a flat combat plateau across levels 55–64 so a 1–2 level gap never turns endgame PvP into a one-sided stomp. Pool formula: `7 + 64 + 2 + 3 = 76 SP` (7 at start + 64 for levels 2–65 + 2 for 1st Ascension at Lv. 30 + 3 for 2nd Ascension at Lv. 60).
 
 - **Levels 1–19 (Village Sandbox):** Everyone starts identically as a Wanderer with no menu class selection. After the tutorial, the hero receives a rusty, incomplete grandfather's chestplate (−20% physical damage taken, −10% speed) and chooses their path: sell it at the village general store for Mage Guild entry capital (5000g) or dismantle it into a blueprint and reforge it into steel. A soft reward ceiling triggers at level 20.
 - **Level 20 (City Recommendation):** A fixed-reward quest from the Village Elder sends the player to the City's Adventurers' Guild branch.
@@ -144,7 +144,7 @@ Progression is anchored by an economic class choice at the start, a four-way res
                 ▼
         [PLAYER-TO-PLAYER GOLD CIRCULATION]
         Direct P2P trade and mail — only within the daily Bonds cap (150g / 400g / 650g / 900g…).
-        Auction house — with a 5–15% fee (listings 250% above the 6-hour median → 90% tax or block).
+        Auction — fee strictly 5–15% (listings 250% above the 6-hour median → 90% tax or block).
         Gold is character-bound: cannot go into the account Shared Vault, cannot be dropped on the ground.
                 │
                 ▼
@@ -155,14 +155,14 @@ Progression is anchored by an economic class choice at the start, a four-way res
     Multi-stage reforging of rusted iron into steel + repairs at the clan blacksmith.
     Level-obsoleting potions (max(0, …) formulas zero out ticks at level 30+).
     Books destroyed on removal (SP stays in the free pool, the book is gone).
-    Auction house fee — 5–15% (mass gold transfer is mathematically unprofitable).
+    Auction house fee — strictly 5–15% (mass gold transfer is mathematically unprofitable).
   ```
 
 - **Bonds:** Gold and item transfer caps scale with shared party playtime, making fresh-account currency selling economically unviable.
 - **Daily Bonds cap (per day, not "per trade"):** all gold-transfer thresholds (150g / 400g / 650g / 900g and beyond) are a **daily cap per player pair**, the pair counter resets once a day. **Gold is character-bound:** it cannot be placed into the account Shared Vault and cannot be dropped on the ground (closes relog-overflow in a secluded spot). Any item placed into the account Shared Vault receives **Account Bound** — it cannot be sold on the auction house or in P2P (only worn by alts or dismantled for scrap).
 - **Boss Anti-Boost:** Entering a boss instance more than 5 levels below the boss triggers a preemptive cutscene one-shot with no resurrection.
 - **Elite Farming & Likes:** a mob mutates into an Elite only if the slain mob had a non-empty inventory, and at most once per spawn; after death the "Weak Blood" debuff blocks a repeated mutation for 15 minutes. Dungeon likes are capped at **+3 reputation per day**, and a repeat like from the same player is allowed no more often than once every 7 days.
-- **Obsolete Consumables:** Scaling potion formulas (e.g., `(30 − Level) / 2.5`) naturally phase out cheap potions by mid-game, creating a steady gold sink. Belt depth is capped at 2 potions per type.
+- **Obsolete Consumables:** Scaling potion formulas (e.g., `(30 − Level) / 2.5`) naturally phase out cheap potions by mid-game, creating a steady gold sink. Belt depth is capped at 2 potions per type. Death applies the "Lingering Dread" debuff for 15 minutes.
 
 ### 3. Combat Math & Physical Logic
 
@@ -182,5 +182,5 @@ Progression is anchored by an economic class choice at the start, a four-way res
 - **Grounded Transit:** Flying inside cities is banned; wagons connect city stations. Glider towers sit in the wilderness and drop players into farming zones with random scatter (blocked for plate wearers). Moving storage between cities requires renting a pack horse and hiring escorts.
 - **Passenger Wagons:** carry the character only, with no cargo — on boarding, the entire backpack except consumables and light personal carry (resources, equipment, blueprints pulled from the book) is **automatically moved to the city warehouse of the departure city only**. The cargo cannot be picked up at the destination city's warehouse — a wagon does not transport the player's belongings at all. **Mass trade caravans** are available **exclusively to clan leaders** and are launched via a purchase in the **Noble House (Rодовое гнездо)** interface (with hired guards and pre-payment).
 - **Reputation & Self-Defense:** Aggressors always flag first, while killing an attacker in self-defense grants +1 reputation. Three unprovoked kills within 5 minutes drop reputation to −20 (Distorted), causing full gear loss on death.
-- **Demon Transformation at −20:** when reputation falls to **−20**, the character becomes a **Demon** under direct player control: `Base_Damage × 2`, **armor 0** (all percentage cuts and flat defense are disabled), world map and minimap are off, everything around is a red hostile target, the reputation counter is frozen at −20. **10-minute timer:** if the Demon is not killed, it begins losing HP (tick every 2 sec) and dies on its own. On death: 100% of equipped weapons drop (armor does not — it was absorbed by the body on transformation), reputation returns to **−19**, and the character gains the permanent **"Redemption"** mark (standard karma washing is closed forever). Exiting the form is only possible through death (in combat or by the timer); self-cancel is unavailable.
+- **Demon Transformation at −20:** when reputation falls to **−20**, the character becomes a **Demon** under direct player control: `Base_Damage × 2`, **armor 0** (all percentage cuts and flat defense are disabled), world map and minimap are off, everything around is a red hostile target, the reputation counter is frozen at −20. **10-minute timer:** if the Demon is not killed, it begins losing HP (tick every 2 sec) and dies on its own. On death: 100% of equipped weapons drop (armor does not — it was absorbed by the body on transformation), reputation returns to **−19**, and the character gains the permanent **"Expiation"** mark (standard karma washing is closed forever). Exiting the form is only possible through death (in combat or by the timer); self-cancel is unavailable.
 - **Level-2 Clans:** the free cot is replaced by upkeep from the clan treasury per resident. Clan combat buffs (+5%..+10% HP/damage at levels 4–5) are **disabled in PvP zones** so the 55–64 combat plateau stays intact.

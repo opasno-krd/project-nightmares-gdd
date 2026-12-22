@@ -67,7 +67,7 @@ Mobs in the rift are enhanced versions of normal creatures in the region.
 Death in the game is not an end or a reason for toxicity, but the start of a mini-quest to reclaim what is yours.
 *   **Safe Equipment:** Upon death, *only* inventory items drop. Equipped items (armor, weapons, books) stay on the character and **do not drop**.
 *   **Soulbound Corpse:** Only the owner can loot their own corpse. Other players cannot interact with your corpse, completely eliminating corpse camping and griefing.
-*   **Evolution of the Killer:** The mob that landed the final (killing) blow instantly mutates into an **Elite version** of itself.
+*   **Evolution of the Killer:** The mob that landed the final (killing) blow instantly mutates into an **Elite version** of itself, **only if the slain player had a non-empty inventory (non-zero loot)** and **no more than once per mob spawn**. After death the character receives a 15-minute **"Lingering Dread"** debuff that blocks the killer mob from mutating again (anti-farm: you cannot deliberately die to farm Elites on the same spawn).
 *   **Reward for Risk:** When you return for your belongings, you face not just the same mobs, but an enhanced group led by the Elite killer. This turns the frustration of death into excitement: "This goblin killed me? Great, now he's an Elite, he'll drop more XP and better loot while I get my stuff back."
 
 ### 4. Rift Boss: Shard of Perception

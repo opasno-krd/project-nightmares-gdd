@@ -6,11 +6,11 @@
 Игрок не может "выучить всё". У него есть жесткий лимит очков навыков (Skill Points, SP). Чтобы выучить новое, нужно **забыть** старое. Это создает постоянную, осмысленную дилемму: потерять ли мне +15% к защите от старой книги ради нового мощного АОЕ-заклинания?
 
 ### 1. Математика Очков Навыков (Всего 76 SP)
-Игрок получает очки не бесконечно, а по четкой схеме:
+Игрок получает очки не бесконечно, а по четкой формуле:
 *   **Старт:** 7 очков (распределяются во время обучения) — это 1-й уровень, а не 0-й.
 *   **Уровни персонажа (2–65):** +1 очко за каждый уровень со 2-го по 65-й — всего **64 SP** за уровни.
 *   **Классовые восхождения:** +2 SP при 1-м восхождении (30 ур.) и +3 SP при 2-м восхождении (60 ур.) — всего **5 SP** за оба восхождения.
-*   **Проверка суммы:** `7 (старт) + 64 (уровни 2–65) + 2 (1-е восхождение, 30 ур.) + 3 (2-е восхождение, 60 ур.) = 76 SP` — ровно **76 очков навыков** на максимальном уровне (65 ур.). Единая лестница вех: **30 ур.** (1-е восхождение + книги Живот/Ноги) -> **55 ур.** (книга Голова; с 55 по 64 ур. идёт боевое плато без резких вертикальных скачков силы, чтобы игроки могли полноценно воевать друг с другом) -> **60 ур.** (2-е восхождение + открытие слота Реликвии) -> **65 ур.** (кап, экипировка Реликвии и пресеты билдов).
+*   **Формула:** `7 SP (старт на 1 ур.) + 64 SP (уровни 2–65, по 1 SP за уровень) + 2 SP (1-е восхождение на 30 ур.) + 3 SP (2-е восхождение на 60 ур.) = 76 SP` — ровно **76 очков навыков** на максимальном уровне (65 ур.). Единая лестница вех: **30 ур.** (1-е восхождение + книги Живот/Ноги) -> **55 ур.** (книга Голова; с 55 по 64 ур. идёт боевое плато без резких вертикальных скачков силы, чтобы игроки могли полноценно воевать друг с другом) -> **60 ур.** (2-е восхождение + открытие слота Реликвии) -> **65 ур.** (кап, экипировка Реликвии и пресеты билдов).
 
 ### 2. Механика "Забвения" (The Forgetting Mechanic)
 *   **Как это работает:** Когда игрок вынимает книгу из слота, все очки, вложенные в эту книгу, **мгновенно возвращаются** в общий пул.
@@ -43,12 +43,11 @@
 The player cannot "learn everything". They have a strict limit of Skill Points (SP). To learn something new, they must **forget** something old. This creates a constant, meaningful dilemma: do I lose +15% defense from my old book to get a new powerful AoE spell?
 
 ### 1. Skill Point Math (Total 76 SP)
-Players do not get points infinitely, but through a clear scheme:
+Players do not get points infinitely, but through a precise formula:
 *   **Start:** 7 points (allocated during the tutorial).
 *   **Character Levels (2–65):** +1 point per level from level 2 through 65 — **64 SP** total from levels.
 *   **Class Ascensions:** +2 SP at the 1st Ascension (Lv. 30) and +3 SP at the 2nd Ascension (Lv. 60) — **5 SP** total across both ascensions.
-*   **Sum check:** `7 (start) + 64 (levels 2–65) + 2 (1st Ascension, Lv. 30) + 3 (2nd Ascension, Lv. 60) = 76 SP` — exactly **76 Skill Points** at max level (Lv. 65). Unified milestone ladder: **Lv. 30** (1st Ascension + Stomach/Legs books) -> **Lv. 55** (Head book; levels 55–64 are a combat plateau without sharp vertical power jumps, so players can fully fight each other) -> **Lv. 60** (2nd Ascension + Relic slot unlock) -> **Lv. 65** (cap, Relic equipping and build presets).
-*   **Total:** Exactly **76 Skill Points** at max level (lvl 65).
+*   **Formula:** `7 SP (starting at Lv. 1) + 64 SP (levels 2–65, 1 SP per level) + 2 SP (1st Ascension at Lv. 30) + 3 SP (2nd Ascension at Lv. 60) = 76 SP` — exactly **76 Skill Points** at max level (Lv. 65). Unified milestone ladder: **Lv. 30** (1st Ascension + Stomach/Legs books) -> **Lv. 55** (Head book; levels 55–64 are a combat plateau without sharp vertical power jumps, so players can fully fight each other) -> **Lv. 60** (2nd Ascension + Relic slot unlock) -> **Lv. 65** (cap, Relic equipping and build presets).
 
 ### 2. The "Forgetting" Mechanic
 *   **How it works:** When a player unequips a book, all points invested in it are **instantly returned** to the global pool.

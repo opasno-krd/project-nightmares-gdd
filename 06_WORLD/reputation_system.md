@@ -11,6 +11,11 @@
 *   **Изгой (-1 до -19):** Подозрительная личность. Стража в столицах не пускает в город (придется пользоваться трущобами или обходными путями). Цены у вендоров выше на 10-15%. Клановые кузнецы и торговцы разговаривают неохотно, предлагая худшие условия.
 *   **Искаженный (-20):** Последняя ступень перед пропастью. При достижении **−20** срабатывает **Проклятие Искажения (Форма Демона)**.
 
+### 1.1. Приоритет проверки стражи на входе в город («встречают по одёжке»)
+Единая последовательность проверки на входе в город:
+1.  **Режим Трущоб (закрытый хаб/данж для нищих):** Пока персонаж в рваных тряпьях из Трущоб и без денег, стража в радиусе входа разворачивает его обратно в закрытую зону Трущоб, пока он не заработает на нормальную одежду (цикл Варгуса за 3 золота).
+2.  **Внешний мир:** Как только персонаж одет и вышел в основной мир, на городских воротах работает **проверка репутации** (Изгоев `-1..-19` стража не пускает в столицы).
+
 ### 1.2. Механика −20: Проклятие Искажения / Форма Демона
 Когда репутация падает до **−20**, персонаж превращается в **Демона** под прямым управлением игрока (осознанная опция для отчаявшихся PK-игроков, а не автоматический «гейм-овер»):
 - **Статы:** урон удваивается (`Базовый_урон × 2`), но **броня падает до 0** (все процентные срезы и плоская защита отключаются).
@@ -18,11 +23,6 @@
 - **Таймер:** если Демона не убьют за **10 минут**, он начинает терять HP (тик каждые 2 сек) и погибает сам по истечении таймера.
 - **Смерть и Искупление:** при смерти Демона выпадает **100% надетого оружия** (броня не выпадает — она была поглощена телом в момент превращения). После гибели репутация возвращается на **−19** (персонаж перестаёт быть всеобщим рейдовым боссом), но он получает перманентную метку **«Искупление»**: стандартная отмывка кармы (мобы/квесты/боссы) закрывается навсегда, остаётся только тяжёлое искупление (см. исключение в `06_WORLD/nightmare_dungeons.md`).
 - **Выход из формы** только через смерть (в бою или по 10-минутному таймеру). Самостоятельная отмена недоступна.
-
-### 1.1. Приоритет проверки стражи на входе в город («встречают по одёжке»)
-Единая последовательность проверки на входе в город:
-1.  **Режим Трущоб (закрытый хаб/данж для нищих):** Пока персонаж в рваных тряпьях из Трущоб и без денег, стража в радиусе входа разворачивает его обратно в закрытую зону Трущоб, пока он не заработает на нормальную одежду (цикл Варгуса за 3 золота).
-2.  **Внешний мир:** Как только персонаж одет и вышел в основной мир, на городских воротах работает **проверка репутации** (Изгоев `-1..-19` стража не пускает в столицы).
 
 ### 2. Механика "Эскалации Агрессии" (Правило 5 минут)
 Система различает "разовую месть" и "серийное гриферство", наказывая последнее с математической жестокостью.
@@ -66,6 +66,14 @@ In this world, reputation doesn't reset with a click. It is a gradual loss or ga
 *   **Outcast (-1 to -19):** Suspicious figure. City guards will not let you into capitals (must use slums or backroads). Vendor prices are 10-15% higher. Clan blacksmiths and traders are reluctant to deal with you, offering worse terms.
 *   **Distorted (-20):** The final step before the abyss.
 
+### 1.2. The -20 Mechanic: Curse of Distortion / Demon Form
+When reputation falls to **-20**, the character turns into a **Demon** under direct player control (a deliberate option for desperate PK players, not an automatic "game over"):
+- **Stats:** damage doubles (`Base_Damage × 2`), but **armor drops to 0** (all percentage cuts and flat defense are disabled).
+- **Interface:** the world map and minimap are turned off. Everything around — both mobs and players — is shown as **red hostile targets**. Karma cannot be washed on mobs: the reputation counter is frozen at -20 for the whole duration of the form.
+- **Timer:** if the Demon is not killed within **10 minutes**, it begins losing HP (a tick every 2 sec) and dies on its own when the timer expires.
+- **Death and Expiation:** on death the Demon drops **100% of equipped weapons** (armor does not drop — it was absorbed by the body at the moment of transformation). After death reputation returns to **-19** (the character stops being a world raid boss), but they receive a permanent **"Expiation"** mark: standard karma washing (mobs/quests/bosses) is closed forever, leaving only the hard path of atonement (see the exception in `06_WORLD/nightmare_dungeons.md`).
+- **Exiting the form** is only possible through death (in combat or via the 10-minute timer). Self-cancel is unavailable.
+
 ### 1.1. Guard Check Priority at the City Entrance ("Clothes Before Reputation")
 A unified check sequence at the city entrance:
 1.  **Slums Mode (closed hub/dungeon for the poor):** While the character wears the Slums' rags and has no money, the guards within the entrance radius turn them back into the closed Slums zone, until they earn enough for proper clothing (the Vargus cycle for 3 gold).
@@ -77,7 +85,7 @@ The system distinguishes between "one-time revenge" and "serial griefing", punis
 *   **Second Kill (within 5 minutes):** If the player kills a second character who **DID NOT attack them first** (unprovoked kill), the penalty is **-5 Reputation**.
 *   **Third Kill (within 5 minutes):** The penalty is **-15 Reputation**.
 *   **Total:** Just 3 unprovoked kills in 5 minutes result in **-21 Reputation**. Since the Demon transformation threshold is -20, this guarantees the instant triggering of the **Curse of Distortion**.
-*   **Exception (Self-Defense):** If the victim attacked the player first, killing them in return is not considered "unprovoked" and does not trigger the escalating penalties.
+*   **Exception (Self-Defense):** If the victim attacked the player first, killing them in return is not considered "unprovoked" and does not trigger the escalating penalties. The aggressor outside a duel always receives **-1 Reputation** and starts the 5-minute escalation window. The defender (the one who did not attack first), upon killing the aggressor, **receives no penalty** and earns **+1 Reputation** for "Noble Defense".
 *   **Effect:** A player can "punish a jerk" in civilized society without the world destroying them. However, attempting a massacre in the town square will result in instant character and gear loss. Serial PK becomes mathematical suicide.
 
 ### 3. Asymmetric Social System (Voting)
