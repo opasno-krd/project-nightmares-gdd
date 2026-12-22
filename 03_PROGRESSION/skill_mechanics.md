@@ -9,8 +9,8 @@
 Игрок получает очки не бесконечно, а по четкой схеме:
 *   **Старт:** 7 очков (распределяются во время обучения) — это 1-й уровень, а не 0-й.
 *   **Уровни персонажа (2–65):** +1 очко за каждый уровень со 2-го по 65-й — всего **64 SP** за уровни.
-*   **Классовые восхождения:** +1 SP при 1-м восхождении (30 ур.) и +2 SP при 2-м восхождении (60 ур.) — всего **2 SP** за оба восхождения.
-*   **Проверка суммы:** `7 (старт) + 64 (уровни 2–65) + 2 (восхождения 30/60) = 76 SP` — ровно **76 очков навыков** на максимальном уровне (65 ур.). Единая лестница вех: **30 ур.** (1-е восхождение + книги Живот/Ноги) -> **55 ур.** (книга Голова; с 55 по 64 ур. идёт боевое плато без резких вертикальных скачков силы, чтобы игроки могли полноценно воевать друг с другом) -> **60 ур.** (2-е восхождение + открытие слота Реликвии) -> **65 ур.** (кап, экипировка Реликвии и пресеты билдов).
+*   **Классовые восхождения:** +2 SP при 1-м восхождении (30 ур.) и +3 SP при 2-м восхождении (60 ур.) — всего **5 SP** за оба восхождения.
+*   **Проверка суммы:** `7 (старт) + 64 (уровни 2–65) + 2 (1-е восхождение, 30 ур.) + 3 (2-е восхождение, 60 ур.) = 76 SP` — ровно **76 очков навыков** на максимальном уровне (65 ур.). Единая лестница вех: **30 ур.** (1-е восхождение + книги Живот/Ноги) -> **55 ур.** (книга Голова; с 55 по 64 ур. идёт боевое плато без резких вертикальных скачков силы, чтобы игроки могли полноценно воевать друг с другом) -> **60 ур.** (2-е восхождение + открытие слота Реликвии) -> **65 ур.** (кап, экипировка Реликвии и пресеты билдов).
 
 ### 2. Механика "Забвения" (The Forgetting Mechanic)
 *   **Как это работает:** Когда игрок вынимает книгу из слота, все очки, вложенные в эту книгу, **мгновенно возвращаются** в общий пул.
@@ -45,8 +45,9 @@ The player cannot "learn everything". They have a strict limit of Skill Points (
 ### 1. Skill Point Math (Total 76 SP)
 Players do not get points infinitely, but through a clear scheme:
 *   **Start:** 7 points (allocated during the tutorial).
-*   **Character Levels:** +1 point for each of 65 levels (64 from levels; plus 5 from two ascensions = 76 SP total pool).
-*   **Class Ascensions:** +1 point at the first ascension (lvl 30) and +1 point at the second (lvl 60). Unified milestone ladder: **lvl 30** (1st ascension + Stomach/Legs books) -> **lvl 55** (Head book; levels 55-64 are a combat plateau without sharp vertical power jumps, so players can fully fight each other) -> **lvl 60** (2nd ascension + Relic slot unlock) -> **lvl 65** (cap, Relic equipping and build presets).
+*   **Character Levels (2–65):** +1 point per level from level 2 through 65 — **64 SP** total from levels.
+*   **Class Ascensions:** +2 SP at the 1st Ascension (Lv. 30) and +3 SP at the 2nd Ascension (Lv. 60) — **5 SP** total across both ascensions.
+*   **Sum check:** `7 (start) + 64 (levels 2–65) + 2 (1st Ascension, Lv. 30) + 3 (2nd Ascension, Lv. 60) = 76 SP` — exactly **76 Skill Points** at max level (Lv. 65). Unified milestone ladder: **Lv. 30** (1st Ascension + Stomach/Legs books) -> **Lv. 55** (Head book; levels 55–64 are a combat plateau without sharp vertical power jumps, so players can fully fight each other) -> **Lv. 60** (2nd Ascension + Relic slot unlock) -> **Lv. 65** (cap, Relic equipping and build presets).
 *   **Total:** Exactly **76 Skill Points** at max level (lvl 65).
 
 ### 2. The "Forgetting" Mechanic
