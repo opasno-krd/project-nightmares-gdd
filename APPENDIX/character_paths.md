@@ -17,13 +17,13 @@
 Герой возвращается в родную деревню к бабушке (в деревнях нет постоялых дворов и трущоб) и получает с чердака **некомплектный ржавый дедовский нагрудник** (только верх кирасы — ни перчаток, ни сапог, ни шлема нет).
 
 **Характеристики стартового нагрудника:**
-- **+20% снижения входящего физического урона.**
-- **Штраф −10% к скорости бега и атаки** (тяжёлая нечищеная броня требует силы и вложений). Вместе с низким уроном «Базового фехтования» это задаёт роль чистого танка для группы: уже с 8–10 уровня мобы требуют пати.
+- **+20% снижения входящего физического урона** (физическая защита).
+- **Штрафы:** −20% к собственному исходящему физическому урону и −10% к скорости передвижения (тяжёлая нечищеная броня требует силы и вложений). Вместе с низким уроном «Базового фехтования» это задаёт роль чистого танка для группы: уже с 8–10 уровня мобы требуют пати.
 
 **Три пути распоряжения наследством (выбор класса через экономику):**
-1. **Продажа в сельпо (старт Мага или Ловкача):** у нагрудника фиксированная высокая цена выкупа у любого вендора (включая деревенское «сельпо», где рядом с базовой экипировкой торгуют вилами, сеном и зерном). Продав нагрудник, игрок получает стартовый капитал на вступление в **Гильдию Магов** (5000g), робу, посох и первые книги — либо на закупку снаряжения ловкача.
+1. **Продажа в сельпо (старт Мага или Ловкача):** у нагрудника фиксированная высокая цена выкупа у любого вендора (включая деревенское «сельпо», где рядом с базовой экипировкой торгуют вилами, сеном и зерном). В стартовой деревне работают базовые отделения и наставники основных гильдий — включая деревенский филиал Гильдии Магов, где за 5000g с продажи нагрудника можно оплатить базовое обучение и начальный гримуар. Продав нагрудник, игрок получает стартовый капитал на вступление в **Гильдию Магов** (5000g), робу, посох и первые книги — либо на закупку снаряжения ловкача. Штаб-квартиры и высшие круги гильдий открываются в большом городе с 20-го уровня.
 2. **Разбор и перековка (путь Воина/Кузнеца):** нагрудник можно разобрать на базовый чертёж и старые заклёпки/детали. Заменив ржавое железо на качественную сталь при перековке, игрок снимает штраф −10% скорости и поднимает резку урона (20% → 25% → … вплоть до эталонных 50% полного латного комплекта). Старые запчасти постоянно требуются в рецептах более высоких тиров брони.
-3. **Оставить как временную броню танка (без вложений в перековку):** игрок сохраняет ржавый дедовский нагрудник до 15–19 уровня ради высокой базовой физической защиты против первых боссов и паков мобов, мирясь со штрафами к атаке и мобильности (−20% собственного физ. урона и −10% скорости передвижения) и экономя стартовое золото на расходники или книги.
+3. **Оставить как временную броню танка (без вложений в перековку):** игрок сохраняет ржавый дедовский нагрудник до 15–19 уровня ради высокой базовой физической защиты против первых боссов и паков мобов, мирясь со штрафами к атаке и мобильности (−20% собственного исходящего физ. урона и −10% скорости передвижения) и экономя стартовое золото на расходники или книги.
 
 ### Путь Мага: Гильдия и Цена Знаний
 Стать магом нельзя «случайно», просто подобрав посох. Магия — это элитарное знание, требующее инвестиций.
@@ -54,13 +54,13 @@ Players are not restricted by a rigid class choice at the start. **Everyone begi
 The hero returns to their native village to their grandmother (villages have no inns and no slums) and receives from the attic a **non-matching rusty grandfather's chestplate** (only the top of the cuirass — no gloves, no boots, no helmet).
 
 **Starting chestplate stats:**
-- **+20% reduction of incoming physical damage.**
-- **−10% penalty to run and attack speed** (heavy uncleaned armor demands strength and investment). Together with the low damage of "Basic Fencing" this sets the role of a pure tank for the party: from level 8–10 mobs already require a party.
+- **+20% reduction of incoming physical damage** (physical defense).
+- **Penalties:** −20% to the character's own outgoing physical damage and −10% to movement speed (heavy uncleaned armor demands strength and investment). Together with the low damage of "Basic Fencing" this sets the role of a pure tank for the party: from level 8–10 mobs already require a party.
 
 **Three ways to dispose of the inheritance (class choice through the economy):**
-1. **Sell to the general store (Mage or Agility start):** the chestplate has a fixed high buyback price at any vendor (including the village "general store", which sells pitchforks, hay and grain next to baseline gear). Selling the chestplate gives the starting capital to join the **Mage Guild** (5000g), buy robes, a staff and the first books — or to buy agility gear.
+1. **Sell to the general store (Mage or Agility start):** the chestplate has a fixed high buyback price at any vendor (including the village "general store", which sells pitchforks, hay and grain next to baseline gear). The starting village hosts basic branches and mentors of the main guilds — including the village branch of the Mage Guild, where the 5000g from the chestplate sale can pay for basic training and the initial grimoire. Selling the chestplate gives the starting capital to join the **Mage Guild** (5000g), buy robes, a staff and the first books — or to buy agility gear. The guild headquarters and higher circles open in the big city from level 20.
 2. **Dismantle & reforge (Warrior/Blacksmith path):** the chestplate can be dismantled into a baseline blueprint and old rivets/parts. Replacing the rusted iron with quality steel during reforging removes the −10% speed penalty and raises the damage cut (20% → 25% → … up to the reference 50% of a full plate set). Old parts are constantly required in higher-tier armor recipes.
-3. **Keep as Temporary Tank Armor (No Reforging Investment):** the player keeps the rusty ancestral chestplate up to levels 15–19 for its high base physical defense against early bosses and mob packs, accepting the penalties to attack and mobility (-20% own physical damage and -10% movement speed) while saving starting gold for consumables or skill books.
+3. **Keep as Temporary Tank Armor (No Reforging Investment):** the player keeps the rusty ancestral chestplate up to levels 15–19 for its high base physical defense against early bosses and mob packs, accepting the penalties to attack and mobility (−20% own outgoing physical damage and −10% movement speed) while saving starting gold for consumables or skill books.
 
 ### The Mage's Path: Guild & Price of Knowledge
 One cannot become a mage "by accident" just by picking up a staff. Magic is elite knowledge requiring investment.

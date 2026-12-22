@@ -1,6 +1,6 @@
 # Система Воздушного Транзита и Баллистики (Aerial Transit & Ballistics)
 
-В "Project Nightmares" быстрое перемещение — это не магия телепортации, а физический процесс, подчиняющийся законам гравитации, аэродинамики и жадности игрока. Система разделена на классы брони, зоны высадки и лимиты веса.
+В "Project Nightmares" быстрое перемещение между городами — это платная сеть пассажирских повозок (мгновенный телепорт персонажа от вокзала до вокзала за фиксированную плату). Физика гравитации, аэродинамика и лимит полётного веса (50 единиц) действуют для планерных вышек при десантировании в открытый мир. Система разделена на классы брони, зоны высадки и лимиты веса.
 
 ### 1. Физика падения: Классы Брони и Гравитация
 Способность игрока пережить прыжок с вышки напрямую зависит от его экипировки.
@@ -28,8 +28,9 @@
 *   **Проблема:** Игрок в легкой броне убил элитного моба, собрал 80 единиц тяжелого скрапа (руды/деталей). Он перегружен и не может улететь обратно в город через вышку.
 *   **Решение (Meaningful Friction):** Игрок вынужден либо:
     1. Идти пешком, рискуя быть убитым ПК-шниками ради его лута.
-    2. Закопать/спрятать часть лута и вернуться за ним позже.
-    3. **Нанять Клановый Караван** (или попросить помощи у соклановцев с вьючными животными), чтобы безопасно вывезти ресурсы.
+    2. Закопать/спрятать часть лута в тайник и вернуться за ним позже.
+    3. Дойти до ближайшего городского вокзала (платная повозка) или попросить друзей с вьючными животными, чтобы безопасно вывезти ресурсы.
+*   **Личная логистика не создаёт трения:** перемещение собственных вещей между городами (вокзал, вьючная лошадь, помощь друзей) не создаёт экономического трения — оно живёт во втором контуре (оптовые закупки казной клана и клановые караваны).
 *   **Клановые караваны и второй экономический контур (Родовое гнездо):** караваны не связаны с личным рюкзаком игрока — это логистика второго экономического контура (казны клана). Лидер клана через интерфейс Родового гнезда закупает оптовые партии ресурсов в городах исключительно за счёт казны клана — для крафта и обязательного содержания самого гнезда (стрел, расходников и регулярной починки оборудования). Цены и объём доступных оптовых партий в городах формируются от реального предложения: сколько скрапметалла на переплавку, руды и сырья сдали городским вендорам новички и игроки. Если в городе не продавали скрап и ресурсы — Родовое гнездо физически испытывает дефицит и не может закупать сырьё. Закупленная партия доставляется в Родовое гнездо физическим клановым караваном по открытому миру (с риском перехвата в PvP-зоне). Массовые торговые караваны (перевозка тяжёлых грузов между городами) доступны **исключительно лидерам кланов** и запускаются через закупку в интерфейсе **Родового гнезда** (с наймом охраны и предоплатой, см. `04_ECONOMY/caravans.md`). Обычный игрок не может «отправить караван» — только попросить КЛ или наняться в охрану.
 *   *Итог:* Система перемещения напрямую стимулирует социальное взаимодействие и создает органический PvPvE-контент на дорогах.
 
@@ -48,7 +49,7 @@
 
 # Aerial Traversal & Ballistics
 
-In "Project Nightmares", fast travel is not a teleportation magic, but a physical process subject to the laws of gravity, aerodynamics, and player greed. The system is divided into armor classes, drop zones, and weight limits.
+In "Project Nightmares", fast travel between cities is a paid passenger-wagon network (instant character teleport from station to station for a fixed fee). The physics of gravity, aerodynamics, and the flight-weight limit (50 units) apply to glider towers when dropping into the open world. The system is divided into armor classes, drop zones, and weight limits.
 
 ### 1. Fall Physics: Armor Classes & Gravity
 A player's ability to survive a jump from a tower depends entirely on their equipment.
@@ -76,8 +77,9 @@ This system creates a powerful economic driver:
 *   **Problem:** A player in light armor kills an elite mob and loots 80 units of heavy scrap (ore/parts). They are overloaded and cannot fly back to the city via a tower.
 *   **Solution (Meaningful Friction):** The player is forced to either:
     1. Walk on foot, risking being killed by PKers for their loot.
-    2. Bury/stash part of the loot and return for it later.
-    3. **Hire a Clan Caravan** (or ask clanmates with pack animals) to safely transport the resources.
+    2. Bury/stash part of the loot in a cache and return for it later.
+    3. Reach the nearest city station (paid wagon) or ask friends with pack animals to safely transport the resources.
+*   **Personal logistics create no friction:** moving one's own belongings between cities (station, pack horse, friends' help) creates no economic friction — it lives in the second contour (clan-treasury wholesale purchases and clan caravans).
 *   **Clan Caravans & the Second Economic Contour (Noble House):** caravans are not tied to the player's personal backpack — this is the logistics of the second economic contour (the clan treasury). The clan leader, through the Noble House (Родовое гнездо) interface, buys wholesale batches of resources in cities strictly at the expense of the clan treasury — for crafting and the mandatory upkeep of the house itself (arrows, consumables, and regular equipment repairs). The prices and available volume of wholesale batches in cities are formed from real supply: how much scrap metal for smelting, ore and raw materials newbies and players actually sold to city vendors. If no scrap and resources were sold in a city, the Noble House physically experiences a shortage and cannot purchase raw materials. The purchased batch is delivered to the Noble House by a physical clan caravan across the open world (with the risk of interception in a PvP zone). Mass trade caravans (heavy inter-city hauling) are available **exclusively to clan leaders** and are launched via a purchase in the **Noble House (Родовое гнездо)** interface (with hired guards and pre-payment, see `04_ECONOMY/caravans.md`). A regular player cannot "send a caravan" — only ask their CL or sign up as a guard.
 *   *Result:* The traversal system directly stimulates social interaction and creates organic PvPvE content on the roads.
 

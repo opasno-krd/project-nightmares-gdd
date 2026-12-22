@@ -26,7 +26,8 @@
 
 ### 4. Фляга Арлекина / Слёзы Мавроди (Harlequin's Flask) — Казино
 Уникальное хай-лвл зелье. Это не просто лечение, это ставка на выживание и удачу, которая напрямую влияет на урон игрока.
-*   **Мгновенный хил (исключительно instant):** Фляга Арлекина даёт исключительно мгновенное случайное восстановление от **25% до 48%** макс. HP (среднее значение ~36.5% HP). Никакой DoT-составляющей у Фляги нет: тики `(Уровень персонажа / 4) * Множитель` и «2 тика по 0.5 сек» полностью удалены из описания и формулы. Диапазон намеренно **сдвинут ниже эталона «Слезы Девы» (~43.3% на 65-м уровне)**: Фляга — это «казино», а не топ-хил; средний выход слабее рейдового эталона, зато есть шанс на удачный ролл выше него.
+*   **Мгновенный хил (исключительно instant):** Фляга Арлекина даёт исключительно мгновенное случайное восстановление от **25% до 48%** макс. HP (в среднем ~36.5% HP). Диапазон намеренно **сдвинут ниже эталона «Слезы Девы» (~43.3% на 65-м уровне)**: Фляга — это «казино», а не топ-хил; средний выход слабее рейдового эталона, зато есть шанс на удачный ролл выше него.
+*   **Экономико-тактическое обоснование через кап пояса (максимум 2 зелья каждого типа):** хотя по соотношению «процент отхила за 1 золото» Фляга (1500g, ~36.5%) выгоднее для соло-фарма, в хай-энд рейдах (60–65 ур.) решает абсолютный потолок лечения за 2 слота пояса: два гарантированных приёма «Слезы Девы» (3000g) дают 86.6% HP против средних 73% HP у двух «Фляг Арлекина». Поэтому для прогресса в хай-энд рейдах 60–65 ур. выгодна гарантированная «Слеза Девы» за 3000g.
 *   **Вторичный эффект: Рулетка Урона (Damage Roulette):**
     *   При использовании зелье накладывает случайный модификатор к итоговому урону персонажа.
     *   *Диапазон:* От **-7%** до **+3%** (шаг 1%). Значение роллится один раз простым рандомом в этих пределах.
@@ -69,7 +70,8 @@ Top-tier potion for difficult bosses and high levels.
 
 ### 4. Harlequin's Flask / Mavrodi's Tears — The Casino
 A unique high-level potion. This is not just healing; it is a gamble on survival and luck that directly affects the player's damage output.
-*   **Instant Heal (exclusively instant):** the Harlequin's Flask gives exclusively an instant random restore from **25% to 48%** of max HP (average value ~36.5% HP). The Flask has no DoT component at all: the `(Character Level / 4) * Multiplier` ticks and the "2 ticks of 0.5 sec" are fully removed from the description and the formula. The range is deliberately **shifted below the "Virgin's Tear" benchmark (~43.3% at level 65)**: the Flask is a "casino", not a top heal; the average output is weaker than the raid benchmark, but there is a chance for a lucky roll above it.
+*   **Instant Heal (exclusively instant):** the Harlequin's Flask gives exclusively an instant random restore from **25% to 48%** of max HP (average value ~36.5% HP). The range is deliberately **shifted below the "Virgin's Tear" benchmark (~43.3% at level 65)**: the Flask is a "casino", not a top heal; the average output is weaker than the raid benchmark, but there is a chance for a lucky roll above it.
+*   **Economic & tactical justification via the belt cap (max 2 potions of each type):** although by the "heal percent per 1 gold" ratio the Flask (1500g, ~36.5%) is more profitable for solo farming, in high-end raids (levels 60–65) the absolute healing ceiling for 2 belt slots decides: two guaranteed "Virgin's Tear" uses (3000g) give 86.6% HP versus an average 73% HP from two "Harlequin's Flasks". Therefore, for progression in high-end raids at levels 60–65, the guaranteed "Virgin's Tear" for 3000g is the profitable choice.
 *   **Secondary Effect: Damage Roulette:**
     *   Upon use, the potion applies a random modifier to the character's total damage output.
     *   *Range:* From **-7%** to **+3%** (1% step). The value is rolled once via simple random within these limits.
