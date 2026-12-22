@@ -26,6 +26,11 @@
 ### 3. Религии и Верования
 Никто не знает, как выглядит Бог или где он находится. Существует несколько религий, каждая трактует его роль по-своему, но все сходятся в одном: **Бог един**.
 
+### 3.1. Расы и Космополитизм Мира (канон)
+Все расы мира живут **в мире и согласии** — расовых войн нет и не было. Крупные города полностью космополитичны: на улицах, в гильдиях и на рынках царит **полное равноправие**, а единый старт «Странником» одинаков для всех (раса влияет только на авторост базовых параметров — стартовые цифры силы/ловкости/интеллекта, а не на права или доступные пути). Никаких расовых штрафов к репутации, ценам или доступу в зоны не существует.
+
+Расовые трения — это **бытовые недомолвки**, а не политика: мелкие предрассудки, семейные байки и косые взгляды в таверне. Изредка встречаются **монорасовые деревеньки** — обычно у староверов или еретиков, поклоняющихся собственным племенным богам (а не Единому). Это локальная замкнутость общин, а не вражда: такая деревня не воюет с соседями, она просто никого не зовёт к себе. Клан, поселение и боевое братство строятся поверх любых расовых линий — и именно это делает «Узы» и клановую систему главным социальным клеем мира.
+
 *   **Ортодоксы (Государственная религия):** Бог создал мир и уснул, чтобы дать людям свободу. Его сны — это испытания, которые нужно пройти.
 *   **Мистики (Тайные культы):** Бог не уснул, он **отравлен**. Его разум распадается, и кошмары — это симптомы его агонии.
 *   **Фаталисты (Нигилисты):** Мира не существует. Мы все — фрагменты сна, и когда Бог проснется (или умрет), всё исчезнет.
@@ -88,6 +93,11 @@ The nobility are greedy, corrupt intriguers who do not participate in wars and c
 
 ### 3. Religions & Beliefs
 No one knows what God looks like or where he is. Several religions exist, each interpreting his role differently, but all agree: **God is one**.
+
+### 3.1. Races & World Cosmopolitanism (Canon)
+All races of the world live **in peace and harmony** — there are no racial wars and never were. Major cities are fully cosmopolitan: streets, guilds and markets practice **complete equality**, and the unified "Wanderer" start is identical for everyone (race only affects the auto-growth of base parameters — starting Strength/Agility/Intellect numbers, not rights or available paths). No racial penalties to reputation, prices, or zone access exist.
+
+Racial friction is **everyday misunderstanding**, not politics: minor prejudices, family tales, and sideways glances in a tavern. **Mono-racial villages** appear rarely — usually among Old Believers or heretics who worship their own tribal gods (not the One). This is local community insularity, not hostility: such a village does not war with its neighbors, it simply calls nobody in. Clans, settlements, and brotherhood in arms are built across any racial lines — and that is exactly what makes the "Bonds" and the clan system the main social glue of the world.
 
 *   **Orthodox (State Religion):** God created the world and fell asleep to give humans freedom. His dreams are trials to be overcome.
 *   **Mystics (Secret Cults):** God did not fall asleep; he was **poisoned**. His mind is unraveling, and the nightmares are symptoms of his agony.

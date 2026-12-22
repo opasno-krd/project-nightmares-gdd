@@ -35,9 +35,12 @@
 
 *   **Уровень 1: Взвод (5 000g).** Казарма на 15 человек. КЛ получает отдельную койку, остальные спят на шумных двухъярусных кроватях. Просыпаешься с 95% HP, без баффов. Есть общий клановый сундук.
 *   **Уровень 2: Рота (20 000g).** Расширение до 50 человек. У каждого бойца появляется **личное спальное место** и **личный сундук** (аналог платной комнаты в таверне, но бесплатно и без еженедельной аренды).
+    *   *Содержание вместо бесплатной койки:* спальное место на 2-м уровне **не бесплатное** — за каждого жильца из **казны клана** ежедневно списывается содержание (фиксированная ставка за голову). Клан с пустым складом не может держать «мёртвые души»: неоплаченное содержание за N дней лишает бойца личного места (он снова спит на двухъярусной койке 1-го уровня) до пополнения казны.
 *   **Уровень 3: Оружейная (50 000g).** Вместимость 50 человек. Появляется клановый кузнец (дешевый ремонт) и склад расходников. Лидер крафтит и выкладывает расходку по честной цене (-50% от рынка или х2 выход материала). КЛ и 5 Офицеров получают отдельные палатки.
 *   **Уровень 4: Полевой Лагерь (100 000g).** Переносится за город (удобно для фарма). Вместимость 65 бойцов, 8 Офицеров. У всех бойцов личные палатки. Появляется бафф **«Боевое братство»**: +5% к HP, +5% к Урону, -10% ко времени перевязки ран.
+    *   *PvP-зоны:* боевые баффы клана (+5%..+10% HP/урона на уровнях 4–5) **отключаются в PvP-зонах** (открытый мир между городами, зоны караванов, арены, осады). Это защищает боевое плато 55–64 ур.: клановый буст не превращает дуэль в избиение. В PvE (данжи, боссы, фарм) баффы работают в полную силу.
 *   **Уровень 5: Знатный Род (Поселение).** Клан превращается в родовое гнездо. Строится в строго определенных точках карты. **Каждый 5-й клан обязан отвоевать место** под поселение (PvP/PvE). Бафф **«Узы крови»**: +7.5% к HP, +10% к длительности бафов, +10% к урону в группе с соклановцами. В поселении работают Кузнец, Зачарователь, Магазин. Лидер формирует локальную медиану цен на скупку ресурсов.
+    *   *PvP-зоны:* «Узы крови» (и любые другие боевые баффы клана) **не действуют в PvP-зонах** — только в PvE. Вне PvP-зон бонус урона в группе с соклановцами не применяется.
 
 ---
 
@@ -76,6 +79,9 @@ Joining a player clan is promoted through **concrete, practical benefits**. Crea
 
 *   **Level 1: Squad (5,000g).** Barracks for 15 people. The Clan Leader (CL) gets a separate cot, others sleep on noisy bunk beds. Wake up with 95% HP, no buffs. Shared clan vault available.
 *   **Level 2: Company (20,000g).** Expands to 50 people. Each fighter gets a **personal bed** and a **personal chest** (equivalent to a paid tavern room, but free and without weekly rent).
+    *   *Upkeep instead of a free cot:* the Level 2 bed is **not free** — a daily upkeep per resident is deducted from the **clan treasury** (a fixed headcount rate). A clan with an empty treasury cannot keep "dead souls": unpaid upkeep for N days strips the fighter of their personal bed (back to the Level 1 bunk bed) until the treasury is refilled.
 *   **Level 3: Armory (50,000g).** Capacity 50 people. A clan blacksmith appears (cheap repairs) and a consumable warehouse. The leader crafts and stocks consumables at a fair price (-50% market rate or x2 material yield). CL and 5 Officers get separate tents.
 *   **Level 4: Field Camp (100,000g).** Relocates outside the city (convenient for farming). Capacity 65 fighters, 8 Officers. All fighters get personal tents. Grants the **"Brotherhood in Arms"** buff: +5% HP, +5% Damage, -10% bandaging time.
+    *   *PvP zones:* clan combat buffs (+5%..+10% HP/damage at levels 4–5) are **disabled in PvP zones** (open world between cities, caravan zones, arenas, sieges). This protects the 55–64 combat plateau: a clan boost must not turn a duel into a stomp. In PvE (dungeons, bosses, farming) the buffs work at full strength.
 *   **Level 5: Noble House (Settlement).** The clan becomes a noble lineage. Built in strictly defined map locations. **Every 5th clan must conquer a spot** for their settlement (PvP/PvE). Buff: **"Blood Ties"**: +7.5% HP, +10% buff duration, +10% damage in a group with clanmates. The settlement features a Blacksmith, Enchanter, and Shop. The Leader sets local median prices for resource purchasing.
+    *   *PvP zones:* "Blood Ties" (and any other clan combat buffs) **do not apply in PvP zones** — only in PvE. Outside PvP zones the clan-group damage bonus is not applied.

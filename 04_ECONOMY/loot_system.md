@@ -11,6 +11,13 @@
 *   **Общественный Лут:** Через 45 секунд труп становится "общественным" — любой желающий может его полутать.
 *   **Исчезновение (5 минут):** Еще через 5 минут труп растворяется с красивым эффектом кошмара, который завершился.
 
+### 1.1. Фарм Элиток и Лайков (Анти-эксплойт)
+*   **Мутация в Элиту — не бесплатный спавн:** обычный моб мутирует в Элиту **только если у погибшего был непустой инвентарь** (есть что лутать). Пустой труп не мутирует — нельзя бесконечно «фармить элиток» на голых респавнах.
+*   **Не чаще 1 раза на спавн:** один и тот же спавн (одна точка/один респавн-слот) мутирует не более **1 раза** — повторная мутация того же спавна невозможна до его полного цикла исчезновения и возрождения.
+*   **Дебафф после смерти:** после смерти (в т.ч. от элитки) персонаж получает дебафф **«Слабая кровь» на 15 минут**, который **блокирует повторную мутацию моба в Элиту** для этого игрока (элитка не заспавнится, пока дебафф активен). Сбросить дебафф нельзя — только выждать.
+*   **Лайки после данжа — суточный кап:** репутация за лайки сопартийцев после успешного данжа/квеста капается на **+3 репутации в день** (суммарно по всем лайкам за сутки). Больше — не засчитывается; это душит «ферму лайков» на буст репутации.
+*   **Запрет повторного лайка от того же игрока:** один и тот же игрок не может лайкнуть одного и того же персонажа чаще **раза в 7 дней**. Повторный лайк в окно 7 дней просто не даёт репутации (UI показывает «лайк уже учтён»). Это закрывает схему «два твинка бесконечно лайкают основного».
+
 ### 2. Пати Лут (Групповая Охота)
 Лидер группы выбирает один из двух режимов распределения лута:
 
@@ -51,6 +58,13 @@ When a player kills a mob alone:
 *   **Personal Window (45 seconds):** The player has 45 seconds to loot the corpse. This is enough time even for a difficult fight.
 *   **Public Loot:** After 45 seconds, the corpse becomes "public" — anyone can loot it.
 *   **Despawn (5 minutes):** After another 5 minutes, the corpse dissolves with a beautiful nightmare-ending effect.
+
+### 1.1. Elite Farming & Likes (Anti-Exploit)
+*   **Elite mutation is not a free spawn:** a regular mob mutates into an Elite **only if the slain mob had a non-empty inventory** (something to loot). An empty corpse does not mutate — you cannot infinitely "farm elites" on naked respawns.
+*   **At most once per spawn:** the same spawn (one spot / one respawn slot) mutates **no more than 1 time** — a repeated mutation of the same spawn is impossible until its full despawn-and-respawn cycle.
+*   **Death debuff:** after death (including to an elite) the character gains the **"Weak Blood" debuff for 15 minutes**, which **blocks a mob's repeated mutation into an Elite** for that player (the elite will not spawn while the debuff is active). It cannot be cleared — only waited out.
+*   **Dungeon likes — daily cap:** reputation from party-member likes after a successful dungeon/quest is capped at **+3 reputation per day** (total across all likes per day). Anything beyond that is not counted; this throttles "like farming" for reputation boosts.
+*   **No repeat like from the same player:** the same player cannot like the same character more often than **once every 7 days**. A repeat like within the 7-day window simply grants no reputation (UI shows "like already counted"). This closes the "two alts infinitely like the main" scheme.
 
 ### 2. Party Loot (Group Hunting)
 The party leader chooses one of two loot distribution modes:

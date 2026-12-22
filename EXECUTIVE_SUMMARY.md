@@ -1,5 +1,17 @@
 # Project Nightmares: Executive Summary (Системная выжимка)
 
+## Паспорт проекта / Project Scope
+
+**Жанр и референсы / Genre & References:** Hardcore Isometric MMORPG / Tactical Action-RPG (*Albion Online × No Rest for the Wicked × Lineage 2*).
+
+**Масштаб и сетевая модель / Scale & Network Model:** единый шард открытого мира, городов и экономики (целевой CCU: 2 000–3 000 игроков) + выделенные инстанс-серверы с повышенным тикрейтом (30–60 Гц) для боссов и Разломов кошмаров — гарантия точных таймингов кувырков, i-frames и локализации ударов.
+
+**Платформа и стек / Platform & Stack:** PC (Windows), клиент на Unreal Engine 5 + гибридный бэкенд (C++/Go под мир и экономику + UE5 Dedicated Instances).
+
+**Питч (High Concept) / Pitch:** мрачная изометрическая MMORPG с элементами психологического хоррора, где выбор класса определяется экономикой, боевая математика строится на физике брони и таймингах без «пианино» скиллов, а защита от RMT вшита в саму архитектуру торговли.
+
+---
+
 Этот документ — концентрированная выжимка ключевых решений GDD для лидов, продюсеров и технических дизайнеров. Показывает, как экономика, боевая математика, прогрессия и социальные механики связаны в единую саморегулирующуюся систему без искусственных запретов.
 
 ## Русский
@@ -34,9 +46,37 @@
 
 ### 2. Экономика и защита от RMT
 
+- **Схема потоков золота (Faucets → Sinks):**
+
+  ```
+  [ИСТОЧНИКИ (Faucets)]
+    Контракты Гильдии приключенцев ──┐
+    Сбыт скрапа и трофеев вендорам ──┤
+    Награды боссов (дроп + золото) ──┤
+    Стартовая продажа дедовского нагрудника в сельпо (одноразовый капитал, только на 20-м ур.) ─┘
+                │
+                ▼
+        [ОБОРОТ ЗОЛОТА МЕЖДУ ИГРОКАМИ]
+        Прямой P2P-трейд и почта — только в пределах суточного капа Уз (150g / 400g / 650g / 900g…).
+        Аукцион — с комиссией 5–15% (выше медианы на 250% → налог 90% или блок лота).
+        Золото привязано к персонажу: нельзя в Общий сундук аккаунта, нельзя выбросить на землю.
+                │
+                ▼
+  [ВЫВОД ЗОЛОТА (Sinks)]
+    Еженедельная аренда жилья — 1000g/нед (просрочка в реальном времени → Трущобы).
+    Налог на клановые койки — содержание из казны клана за каждого жильца (клан 2-го уровня).
+    Вступление в Гильдию Магов — 5000g (стартовый капитал с продажи нагрудника).
+    Поэтапная перековка ржавого железа в сталь + ремонт у кланового кузнеца.
+    Устаревающие по уровню зелья (формулы с max(0, …) обнуляют тики к 30+ уровню).
+    Сгорающие при удалении книги (SP остаётся в свободном пуле, книга уничтожается).
+    Комиссия аукциона — 5–15% (массовый трансфер золота математически убыточен).
+  ```
+
 - **Узы (Bonds):** лимит передачи золота и ценностей между игроками привязан к таймеру совместной игры в группе, делая продажу валюты «с нуля» экономически невозможной.
+- **Суточный кап Уз (дневной, а не «за сделку»):** все пороги передачи золота (150g / 400g / 650g / 900g и далее) — это **дневной кап на пару игроков**, счётчик пары сбрасывается раз в сутки. **Золото привязано к персонажу:** его нельзя положить в Общий сундук аккаунта и нельзя выбросить на землю (закрывает перелив через релог в укромном месте). Любая вещь, положенная в Общий сундук аккаунта, получает **Account Bound** — её нельзя продать ни на аукционе, ни в P2P (только носить твинками или разобрать на скрап).
 - **Правило 24 часов и Ваучеры:** выбитая целая экипировка свободна для P2P-трейда и аукциона первые 24 часа. После этого она получает частичную привязку (жёлтый замок) и выставляется на 7-дневный аукцион только при наличии Ваучера продажи (выдаётся высокоуровневому игроку за помощь в убийстве босса новичку не более чем на 5 уровней ниже босса). После P2P-передачи вещь намертво привязывается к аккаунту (Account Bound).
 - **Анти-буст на боссах:** вход в инстанс босса персонажем более чем на 5 уровней ниже босса запускает превентивный ваншот в кат-сцене без возможности воскрешения.
+- **Фарм элиток и лайков:** моб мутирует в Элиту только при непустом инвентаре у погибшего и не более 1 раза на спавн; после смерти дебафф «Слабая кровь» на 15 минут блокирует повторную мутацию. Лайки после данжа капаются на **+3 репутации в день**, повторный лайк от того же игрока — не чаще раза в 7 дней.
 - **Устаревающие расходники:** формулы зелий (например, `(30 − Уровень) / 2.5`) делают дешёвые банки неэффективными к мид-гейму, создавая постоянный Gold Sink. Глубина пояса ограничена 2 зельями каждого типа.
 
 ### 3. Боевая математика и физическая логика
@@ -55,7 +95,10 @@
 ### 4. Логистика и социальный контроль
 
 - **Честное перемещение:** внутри городов полёты запрещены; между вокзалами ходят повозки. Планерные вышки стоят в дикой природе и высаживают в фарм-зоны со случайным разбросом (латникам вышки недоступны). Перевозка склада между городами требует аренды вьючной лошади и охраны.
+- **Пассажирские повозки:** перевозят только самого персонажа — при посадке всё содержимое рюкзака, кроме расходников и лёгкой личной поклажи (ресурсы, экипировка, вынутые из книги чертежи), **автоматически переносится в городской склад**. **Массовые торговые караваны** доступны **исключительно лидерам кланов** и запускаются через закупку в интерфейсе **Родового гнезда** (с наймом охраны и предоплатой).
 - **Репутация и самооборона:** агрессор всегда получает флаг первым, а убийство нападавшего в самообороне даёт +1 к репутации. Серийные убийцы за 3 непровоцированных убийства за 5 минут падают до −20 (Искажённый) с потерей экипировки при смерти.
+- **Превращение в Демона на −20:** при падении репутации до **−20** персонаж становится **Демоном** под прямым управлением игрока: `Базовый_урон × 2`, **броня 0** (все процентные срезы и плоская защита отключаются), карта и миникарта выключены, все вокруг — красные враждебные цели, счётчик репутации заморожен на −20. **Таймер 10 минут:** если Демона не убьют, он начинает терять HP (тик каждые 2 сек) и погибает сам. Смерть: выпадает 100% надетого оружия (броня не выпадает — поглощена телом), репутация возвращается на **−19**, перманентная метка **«Искупление»** (стандартная отмывка кармы закрывается навсегда). Выход из формы — только через смерть (в бою или по таймеру), самостоятельная отмена недоступна.
+- **Кланы 2-го уровня:** бесплатная койка заменяется содержанием из казны клана за каждого жильца. Боевые баффы клана (+5%..+10% HP/урона на уровнях 4–5) **отключаются в PvP-зонах**, чтобы не ломать боевое плато 55–64 ур.
 
 ## English
 
@@ -89,9 +132,36 @@ Progression is anchored by an economic class choice at the start, a four-way res
 
 ### 2. Economy & Anti-RMT Design
 
+- **Gold Flow Diagram (Faucets → Sinks):**
+
+  ```
+  [SOURCES (Faucets)]
+    Adventurers' Guild contracts ──┐
+    Selling scrap and trophies to vendors ──┤
+    Boss rewards (drops + gold) ──┤
+    One-time sale of the grandfather's chestplate at the village store (starting capital, level 20 only) ─┘
+                │
+                ▼
+        [PLAYER-TO-PLAYER GOLD CIRCULATION]
+        Direct P2P trade and mail — only within the daily Bonds cap (150g / 400g / 650g / 900g…).
+        Auction house — with a 5–15% fee (listings 250% above the 6-hour median → 90% tax or block).
+        Gold is character-bound: cannot go into the account Shared Vault, cannot be dropped on the ground.
+                │
+                ▼
+  [GOLD SINKS]
+    Weekly housing rent — 1000g/week (real-time default → eviction into the Slums).
+    Clan cot upkeep — treasury deduction per resident (clan level 2).
+    Mage Guild entry — 5000g (starting capital from the chestplate sale).
+    Multi-stage reforging of rusted iron into steel + repairs at the clan blacksmith.
+    Level-obsoleting potions (max(0, …) formulas zero out ticks at level 30+).
+    Books destroyed on removal (SP stays in the free pool, the book is gone).
+    Auction house fee — 5–15% (mass gold transfer is mathematically unprofitable).
+  ```
+
 - **Bonds:** Gold and item transfer caps scale with shared party playtime, making fresh-account currency selling economically unviable.
-- **24-Hour Rule & Vouchers:** Dropped intact gear is freely tradable via P2P or auction for 24 hours. Afterward, it becomes partially bound (yellow lock) and can only be listed on the 7-day auction with a Sale Voucher (awarded to a high-level player who helps a newcomer within 5 levels of a boss defeat it). Any P2P trade immediately binds the item to the recipient's account permanently.
+- **Daily Bonds cap (per day, not "per trade"):** all gold-transfer thresholds (150g / 400g / 650g / 900g and beyond) are a **daily cap per player pair**, the pair counter resets once a day. **Gold is character-bound:** it cannot be placed into the account Shared Vault and cannot be dropped on the ground (closes relog-overflow in a secluded spot). Any item placed into the account Shared Vault receives **Account Bound** — it cannot be sold on the auction house or in P2P (only worn by alts or dismantled for scrap).
 - **Boss Anti-Boost:** Entering a boss instance more than 5 levels below the boss triggers a preemptive cutscene one-shot with no resurrection.
+- **Elite Farming & Likes:** a mob mutates into an Elite only if the slain mob had a non-empty inventory, and at most once per spawn; after death the "Weak Blood" debuff blocks a repeated mutation for 15 minutes. Dungeon likes are capped at **+3 reputation per day**, and a repeat like from the same player is allowed no more often than once every 7 days.
 - **Obsolete Consumables:** Scaling potion formulas (e.g., `(30 − Level) / 2.5`) naturally phase out cheap potions by mid-game, creating a steady gold sink. Belt depth is capped at 2 potions per type.
 
 ### 3. Combat Math & Physical Logic
@@ -110,4 +180,7 @@ Progression is anchored by an economic class choice at the start, a four-way res
 ### 4. Traversal & Social Self-Regulation
 
 - **Grounded Transit:** Flying inside cities is banned; wagons connect city stations. Glider towers sit in the wilderness and drop players into farming zones with random scatter (blocked for plate wearers). Moving storage between cities requires renting a pack horse and hiring escorts.
+- **Passenger Wagons:** carry the character only — on boarding, the entire backpack except consumables and light personal carry (resources, equipment, blueprints pulled from the book) is **automatically moved to the city warehouse**. **Mass trade caravans** are available **exclusively to clan leaders** and are launched via a purchase in the **Noble House (Rодовое гнездо)** interface (with hired guards and pre-payment).
 - **Reputation & Self-Defense:** Aggressors always flag first, while killing an attacker in self-defense grants +1 reputation. Three unprovoked kills within 5 minutes drop reputation to −20 (Distorted), causing full gear loss on death.
+- **Demon Transformation at −20:** when reputation falls to **−20**, the character becomes a **Demon** under direct player control: `Base_Damage × 2`, **armor 0** (all percentage cuts and flat defense are disabled), world map and minimap are off, everything around is a red hostile target, the reputation counter is frozen at −20. **10-minute timer:** if the Demon is not killed, it begins losing HP (tick every 2 sec) and dies on its own. On death: 100% of equipped weapons drop (armor does not — it was absorbed by the body on transformation), reputation returns to **−19**, and the character gains the permanent **"Redemption"** mark (standard karma washing is closed forever). Exiting the form is only possible through death (in combat or by the timer); self-cancel is unavailable.
+- **Level-2 Clans:** the free cot is replaced by upkeep from the clan treasury per resident. Clan combat buffs (+5%..+10% HP/damage at levels 4–5) are **disabled in PvP zones** so the 55–64 combat plateau stays intact.

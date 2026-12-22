@@ -11,7 +11,7 @@
 ### 2. Зонирование и Точки Высадки (Drop Zones)
 При входе на вышку игрок открывает тактическую карту мира.
 *   **Внутри городов планеров и вышек нет** (запрещено правилами безопасности города из-за риска разрушений при посадке).
-*   **Между городами** перемещение идёт на **повозках** (мгновенный телепорт от вокзала до вокзала).
+*   **Между городами** перемещение идёт на **повозках** (мгновенный телепорт от вокзала до вокзала). Пассажирская повозка перевозит **только самого персонажа**: при посадке всё содержимое рюкзака, кроме расходников и лёгкой личной поклажи (ресурсы, экипировка, вынутые из книги чертежи), **автоматически переносится в городской склад** города отправления. Забрать груз можно на складе города назначения (или вернуться за ним физически) — садиться на повозку «с полным рюкзаком руды» нельзя.
 *   **Вышки воздушного транзита** расположены в открытом мире и на подступах к городам — они используются для вылета на планере в фарм-зоны (с небольшим рандомом точки приземления).
 *   **Город-Дикая местность (Wilderness Scatter):** Игрок выбирает не конкретную точку (X,Y), а **Зону (Hex/Region)**. Приземление происходит **рандомно** в пределах этой зоны. Игрок должен быть готов к тому, что он приземлится в болоте, на дереве или в 300 метрах от нужной пещеры.
 *   **Запретные Зоны (Boss / Nightmare Rifts):** Зоны обитания Эндгейм-боссов и элитных угроз имеют статус "No-Fly Zone".
@@ -29,7 +29,7 @@
 *   **Решение (Meaningful Friction):** Игрок вынужден либо:
     1. Идти пешком, рискуя быть убитым ПК-шниками ради его лута.
     2. Закопать/спрятать часть лута и вернуться за ним позже.
-    3. **Нанять Клановый Караван** (или попросить помощи у соклановцев с вьючными животными), чтобы безопасно вывезти ресурсы.
+    3. **Нанять Клановый Караван** (или попросить помощи у соклановцев с вьючными животными), чтобы безопасно вывезти ресурсы. Массовые торговые караваны (перевозка тяжёлых грузов между городами) доступны **исключительно лидерам кланов** и запускаются через закупку в интерфейсе **Родового гнезда** (с наймом охраны и предоплатой, см. `04_ECONOMY/caravans.md`). Обычный игрок не может «отправить караван» — только попросить КЛ или наняться в охрану.
 *   *Итог:* Система перемещения напрямую стимулирует социальное взаимодействие и создает органический PvPvE-контент на дорогах.
 
 ### 5. Механика Переноса Базы: Аренда Лошади и Сундука (Chest Relocation)
@@ -58,7 +58,7 @@ A player's ability to survive a jump from a tower depends entirely on their equi
 ### 2. Zoning & Drop Zones
 When entering a tower, the player opens the tactical world map.
 *   **No gliders or towers inside cities** (forbidden by city safety rules due to the risk of destruction on landing).
-*   **Between cities** travel happens on **wagons** (instant teleport from station to station).
+*   **Between cities** travel happens on **wagons** (instant teleport from station to station). A passenger wagon carries **the character only**: on boarding, the entire backpack contents except consumables and light personal carry (resources, equipment, blueprints pulled from the book) are **automatically moved to the city warehouse** of the departure city. The cargo can be picked up at the destination city's warehouse (or fetched back physically) — boarding a wagon "with a full backpack of ore" is not possible.
 *   **Air transit towers** are located in the open world and on the approaches to cities — they are used to launch a glider into farming zones (with a small randomization of the landing point).
 *   **City-to-Wilderness (Wilderness Scatter):** The player selects a Zone (Hex/Region) instead of a specific X,Y coordinate. Landing is randomized within that zone. The player must be prepared to land in a swamp, a tree, or 300 meters away from the target cave.
 *   **Boss / Nightmare Rifts (No-Fly Zones):** Endgame boss zones and elite threats have a "No-Fly Zone" status.
@@ -76,7 +76,7 @@ This system creates a powerful economic driver:
 *   **Solution (Meaningful Friction):** The player is forced to either:
     1. Walk on foot, risking being killed by PKers for their loot.
     2. Bury/stash part of the loot and return for it later.
-    3. **Hire a Clan Caravan** (or ask clanmates with pack animals) to safely transport the resources.
+    3. **Hire a Clan Caravan** (or ask clanmates with pack animals) to safely transport the resources. Mass trade caravans (heavy inter-city hauling) are available **exclusively to clan leaders** and are launched via a purchase in the **Noble House (Rодовое гнездо)** interface (with hired guards and pre-payment, see `04_ECONOMY/caravans.md`). A regular player cannot "send a caravan" — only ask their CL or sign up as a guard.
 *   *Result:* The traversal system directly stimulates social interaction and creates organic PvPvE content on the roads.
 
 ### 5. Base Relocation Mechanics: Horse & Chest Rental
